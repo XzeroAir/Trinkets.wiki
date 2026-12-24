@@ -10,7 +10,8 @@ A direct melee hit also deals 25% of its damage to nearby targets around the one
 
 ## Configuration
 
-Enable extended mining and list blocks that should be excluded. Turn off extended mining to keep the other benefits.
+- **Extended mining:** Turn this off to mine one block at a time without losing the other Large Hands benefits.
+- **Excluded blocks:** List blocks you don’t want the area mining effect to break.
 
 **File** under [`config/trinkets/`](Configuration): `races/titan.cfg`.
 

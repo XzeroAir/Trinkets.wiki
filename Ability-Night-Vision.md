@@ -12,7 +12,9 @@ Open **Options > Controls > Trinkets and Baubles** and look for **Dragons Eye: N
 
 ## Configuration
 
-Set whether Night Vision is available, its MP cost and whether Magic Affinity reduces the cost. Change the source you actually use.
+- **Availability:** Enable or disable Night Vision for the specific race or item. Disabling the ring does not disable the ability for a Dragon.
+- **Mana:** Set the base MP cost for that source.
+- **Magic Affinity:** Choose whether affinity adjusts that cost.
 
 **Files** under [`config/trinkets/`](Configuration): `races/dragon.cfg`, `races/faelis.cfg`, `items/glow_ring.cfg`, `items/dragon_eye.cfg`.
 

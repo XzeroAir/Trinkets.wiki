@@ -16,7 +16,12 @@ A Dark Slime has a 100% protection ability and a separate racial rule that allow
 
 ## Configuration
 
-Set the protection mode and amount under **Protection**. If the mode permits healing, choose how to calculate excess resistance. The Dark form has separate [damage rules](Elements) under **Elements > Dark > Damage Types**.
+Open **Elements > Dark > Abilities > Dark Immunity** in the race file. For equipment, edit the item file instead.
+
+- **Protection Mode:** Choose resistance, immunity or a [healing mode](Ability-Elemental-Protection#configuration).
+- **Resistance Percentage:** Most Dark forms grant 200% resistance with excess healing. The Wither Ring uses 100% conversion instead.
+- **Overheal Basis:** For healing from excess resistance, choose whether armor reduces the healing.
+- **Damage Types:** Use **Elements > Dark > Damage Types** for the form’s separate [damage rules](Elements).
 
 **Files** under [`config/trinkets/`](Configuration): `items/wither_ring.cfg`, `races/<race>.cfg`.
 

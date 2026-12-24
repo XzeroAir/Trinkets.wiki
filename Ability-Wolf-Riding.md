@@ -14,7 +14,8 @@ Press **Race: Active** while mounted to order an attack.
 
 ## Configuration
 
-Enable or disable wolf riding. The Goblin's general mount permissions and mount lists are separate from this ability.
+- **Wolf riding:** Enable or disable this ability for Goblins.
+- **Other mounts:** Edit the Goblin’s general mount permissions and lists separately.
 
 **File** under [`config/trinkets/`](Configuration): `races/goblin.cfg`.
 

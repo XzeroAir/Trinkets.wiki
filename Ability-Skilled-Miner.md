@@ -10,7 +10,9 @@ The natural Fortune bonus stacks with Fortune on your tool but does not apply wi
 
 ## Configuration
 
-Adjust innate Fortune, stacking with tool Fortune, mining requirements, block lists and experience bonuses.
+- **Fortune:** Enable innate Fortune and choose whether it stacks with Fortune on your tool.
+- **Mining speed:** Set the mining requirements and edit the list of affected blocks.
+- **Experience:** Enable bonus XP, set the minimum and maximum bonus and choose which blocks qualify.
 
 **File** under [`config/trinkets/`](Configuration): `races/dwarf.cfg`.
 

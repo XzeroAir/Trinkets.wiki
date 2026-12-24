@@ -8,7 +8,9 @@ Prevents fall and kinetic impact damage, including collisions while flying into 
 
 ## Configuration
 
-Set the damage multiplier, MP cost and Magic Affinity scaling. A zero damage multiplier prevents the impact damage.
+- **Damage multiplier:** The default `0` prevents fall and kinetic impact damage.
+- **Mana:** Set the MP cost of the protection.
+- **Magic Affinity:** Choose whether affinity affects the cost.
 
 **File** under [`config/trinkets/`](Configuration): `items/inertia_null.cfg`.
 

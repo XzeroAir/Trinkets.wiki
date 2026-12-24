@@ -12,7 +12,11 @@ The default field costs 125 MP before [Magic Affinity](Mana). A Fairy pays one t
 
 ## Configuration
 
-Change cast range, field size, duration, pulse timing, effects, repair and growth. Costs can depend on duration, effect count and effect level. Magic Affinity scaling is optional.
+- **Reach:** Set how far away you can cast. The default is 15 blocks.
+- **Field size:** Set the horizontal and vertical radii separately. Defaults: 3 blocks horizontally and 2 vertically.
+- **Timing:** Set the initial delay, duration, pulse interval and delay before a target can be affected again. The default duration is 120 ticks.
+- **Pulse effects:** Choose potion effects, the amount of item repair and the number of growth attempts per pulse.
+- **Mana:** Set costs per second, per effect and per effect level. Choose whether Magic Affinity reduces the total.
 
 **File** under [`config/trinkets/`](Configuration): `races/fairy.cfg`.
 

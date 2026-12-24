@@ -14,7 +14,13 @@ Sharing can kill your partner. If partner protection is enabled, damage they can
 
 ## Configuration
 
-Set the damage and healing shares, partner protection, health balancing, distance requirement, experience bonus and Hardcore behavior. Client settings control the partner display.
+- **Damage sharing:** Choose how much of a hit goes to your partner. The default is half. You can also scale the damage they receive.
+- **Partner protection:** If your partner can’t safely take the full share, you take the remainder. This option is off by default.
+- **Healing:** Sharing is off by default. If enabled, the default share is half.
+- **Health balancing:** Enable this to transfer health from the healthier partner to the other.
+- **Distance:** Choose whether sharing requires a nearby partner. Set the experience bonus separately (25% by default).
+- **Hardcore Death Link:** Off by default. Enabling it can kill you when your partner dies.
+- **Client display:** Show or hide the partner panel and adjust its position.
 
 **File** under [`config/trinkets/`](Configuration): `items/linking_locket.cfg`.
 

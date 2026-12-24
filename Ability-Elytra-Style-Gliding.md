@@ -12,7 +12,10 @@ Gliding itself costs no MP. A burst of lift is free for Fairies and costs Dragon
 
 ## Configuration
 
-Set the cost of gliding, whether you can gain lift, the strength and cost of that lift, collision damage and Magic Affinity scaling.
+- **Gliding:** Set the MP cost of staying in a glide.
+- **Lift:** Choose whether you can gain altitude. Lift has its own strength and MP cost.
+- **Magic Affinity:** Choose whether affinity reduces the mana cost.
+- **Collisions:** Choose whether crashing into a wall deals damage.
 
 **Files** under [`config/trinkets/`](Configuration): `races/dragon.cfg`, `races/fairy.cfg`.
 

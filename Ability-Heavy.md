@@ -16,7 +16,8 @@ Hold **Sneak** before you reach the field and keep holding it until you’re cle
 
 ## Configuration
 
-Turn Heavy on or off. Plant trampling has its own switch, so you can keep the weight without damaging crops.
+- **Weight:** Disable Heavy to remove the extra sinking entirely.
+- **Trampling:** Turn off just this option to protect plants and farmland while keeping the extra weight.
 
 **File** under [`config/trinkets/`](Configuration): `races/titan.cfg`.
 

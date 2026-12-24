@@ -8,7 +8,8 @@ While airborne, swing to rise or hold Sneak and swing to descend. Stop swinging 
 
 ## Configuration
 
-Turn Weightless on or off. The ability itself has no strength or MP cost slider.
+- **Availability:** Enable or disable Weightless on the stone.
+- **Strength and mana:** There are no separate settings for lift strength or MP cost.
 
 **File** under [`config/trinkets/`](Configuration): `items/weightless_stone.cfg`.
 

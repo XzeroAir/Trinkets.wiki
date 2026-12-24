@@ -12,7 +12,8 @@ This ability requires First Aid. The shield has a chance to save you from a fata
 
 ## Configuration
 
-Under the shield's compatibility abilities, enable headshot protection and set its chance to trigger with First Aid.
+- **Headshot protection:** Enable it under the shield’s compatibility abilities. Requires First Aid.
+- **Trigger chance:** The default `100` means **1 in 100**, not 100%. A smaller positive number makes protection more likely.
 
 **File** under [`config/trinkets/`](Configuration): `items/damage_shield.cfg`.
 

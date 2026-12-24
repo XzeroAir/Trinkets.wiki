@@ -14,7 +14,10 @@ If your pack uses a dedicated key instead, check **Arcing Orb: Dodge** in Contro
 
 ## Configuration
 
-Adjust MP cost, cooldown, stun and stun radius. The client option controls whether movement keys trigger a dodge.
+- **Mana:** Set the base cost (30 MP) and whether Magic Affinity reduces it.
+- **Cooldown:** Set the delay between dodges. The default is 20 ticks.
+- **Stun:** Turn stunning on or off and set its radius. The default radius is 2 blocks.
+- **Controls:** Choose double-tapping or holding the dodge key with a movement key in the client settings.
 
 **File** under [`config/trinkets/`](Configuration): `items/arcing_orb.cfg`.
 

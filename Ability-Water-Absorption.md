@@ -14,7 +14,9 @@ Requires [Simple Difficulty](https://www.curseforge.com/minecraft/mc-mods/simple
 
 ## Configuration
 
-Enabled by default. Set the amount restored and the interval between refills under Water Absorption.
+- **Availability:** Enabled by default. Requires a supported thirst mod.
+- **Amount:** Set how many thirst points each refill restores. The default is 1.
+- **Interval:** Set the delay between refills. The default is 20 ticks, or one second at normal game speed.
 
 **File** under [`config/trinkets/`](Configuration): `items/sea_stone.cfg`.
 

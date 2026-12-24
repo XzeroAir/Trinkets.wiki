@@ -18,7 +18,9 @@ Water Affinity compensates for the underwater mining penalty and the extra slowd
 
 ## Configuration
 
-**Bubbles** sets the minimum air supply from 0 to 10 bubbles (default: **1**). Setting it to **0** disables breathing in both modes. Underwater mining has its own switch and is enabled by default.
+- **Bubbles:** Set the minimum air supply from `0` to `10` bubbles. The default is `1`. Setting it to `0` disables breathing in both modes.
+- **Breathing mode:** Use vanilla Water Breathing instead of maintaining a minimum air supply. Better Diving integration also uses the vanilla effect.
+- **Underwater mining:** Enabled by default. This switch is independent of breathing.
 
 **File** under [`config/trinkets/`](Configuration): `items/sea_stone.cfg`.
 

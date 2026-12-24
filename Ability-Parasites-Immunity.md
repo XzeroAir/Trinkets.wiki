@@ -12,7 +12,8 @@ Requires [Simple Difficulty](https://www.curseforge.com/minecraft/mc-mods/simple
 
 ## Configuration
 
-Enabled by default. Change the survival compatibility settings for the item or race.
+- **Default:** Enabled for supported sources.
+- **Survival compatibility:** Toggle this protection for the item or race you use.
 
 **File** under [`config/trinkets/`](Configuration): `items/sea_stone.cfg`.
 

@@ -18,7 +18,8 @@ Skilled Swimmer cancels the extra weight from [Heavy](Ability-Heavy) when you sw
 
 ## Configuration
 
-Skilled Swimmer is enabled by default. The old swimming tweaks are off by default and only apply when T&B’s global swimming system is off. For underwater breathing, see [Water Affinity](Ability-Water-Affinity).
+- **Swimming:** Skilled Swimmer is enabled by default. It doesn’t control [underwater breathing](Ability-Water-Affinity).
+- **Old swimming tweaks:** Off by default. These only apply when the global Trinkets and Baubles swimming system is off.
 
 **File** under [`config/trinkets/`](Configuration): `items/sea_stone.cfg`.
 

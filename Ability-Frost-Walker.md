@@ -8,7 +8,8 @@ Approach the water's edge on foot. Water near your feet freezes into a temporary
 
 ## Configuration
 
-Switch the ability on or off for the Ice form. There is no separate radius setting in this ability.
+- **Ice form:** Switch Frost Walker on or off. It’s enabled by default.
+- **Radius:** This ability has no separate range setting.
 
 **Files** under [`config/trinkets/`](Configuration): `races/dragon.cfg`, `items/dragon_eye.cfg`.
 

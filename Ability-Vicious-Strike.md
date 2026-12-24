@@ -12,7 +12,8 @@ Melee attacks have a 1 in 4 chance to inflict Bleed. A Faelis inflicts 15 second
 
 ## Configuration
 
-Set the chance and duration of [Bleed](Potion-Effects). You can also switch off the Bleeding substitution described below.
+- **Bleed:** Set the chance to inflict [Bleed](Potion-Effects) and how long it lasts.
+- **Defiled Lands:** Disable the Bleeding substitution to keep the claw’s own effect when that mod is installed.
 
 **File** under [`config/trinkets/`](Configuration): `items/faelis_claw.cfg`.
 

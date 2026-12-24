@@ -8,7 +8,12 @@ Grants 100% Water resistance. It does not supply air. The Stone of the Sea also 
 
 ## Configuration
 
-Set the protection mode and amount under **Protection**. If the mode permits healing, choose how to calculate excess resistance. The Water form has separate [damage rules](Elements) under **Elements > Water > Damage Types**.
+Open **Elements > Water > Abilities > Water Immunity** in the race file. For equipment, edit the item file instead.
+
+- **Protection Mode:** Choose resistance, immunity or a [healing mode](Ability-Elemental-Protection#configuration).
+- **Resistance Percentage:** The default is 100% Water resistance. A weakness can lower your total.
+- **Overheal Basis:** For healing from excess resistance, choose whether armor reduces the healing.
+- **Damage Types:** Use **Elements > Water > Damage Types** for the form’s separate [damage rules](Elements).
 
 **Files** under [`config/trinkets/`](Configuration): `items/sea_stone.cfg`, `races/<race>.cfg`.
 

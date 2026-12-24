@@ -16,7 +16,11 @@ Use **Ender Crown: Teleport** to teleport to a random nearby position. The base 
 
 ## Configuration
 
-Adjust teleport chances and costs, water damage, hit avoidance and how Endermen spawn, follow, retaliate and drop items or experience. Chest access has its own settings.
+- **Teleportation:** Set separate costs for manual and automatic teleportation. Defaults: 50% and 25% of maximum MP before Magic Affinity. You can also change the chance to teleport on eligible indirect hits.
+- **Defense:** Set the chance to ignore a hit. Water damage has its own switch and is off by default.
+- **Endermen:** Set the chance to summon one when hit. Choose whether Endermen can teleport, follow you or retaliate.
+- **Drops:** Allow item drops and experience independently.
+- **Storage:** Configure [Open Ender Chest](Ability-Ender-Chest) separately.
 
 **File** under [`config/trinkets/`](Configuration): `items/ender_crown.cfg`.
 

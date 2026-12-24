@@ -10,7 +10,9 @@ The base cost is 100% of your maximum MP. With 200 maximum MP and 2 Magic Affini
 
 ## Configuration
 
-Under Ender Queen, turn chest access on or off and set its MP cost and Magic Affinity scaling independently of teleportation. Assign the key in [Controls](Controls).
+- **Access:** Enable or disable chest access under **Ender Queen**. Assign the key in [Controls](Controls).
+- **Mana:** The default base cost is 100% of maximum MP. Teleportation has separate costs.
+- **Magic Affinity:** Turn cost reduction on or off independently of teleportation.
 
 **File** under [`config/trinkets/`](Configuration): `items/ender_crown.cfg`.
 

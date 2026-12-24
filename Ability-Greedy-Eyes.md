@@ -10,7 +10,11 @@ Look for particles marking the nearest matching block. The default search reache
 
 ## Configuration
 
-Choose target blocks, closest target behavior, horizontal and vertical range, scan interval, MP cost and Magic Affinity scaling. Client options control particles, growls and volume.
+- **Targets:** Edit the list of blocks you can search for and choose whether to show only the nearest match.
+- **Search area:** Set horizontal and vertical reach separately. Defaults: 12 blocks horizontally and 6 vertically.
+- **Scan interval:** Longer intervals update the results less often.
+- **Mana:** Set the MP cost and whether Magic Affinity reduces it.
+- **Client effects:** Adjust particles, when the growl plays and its volume.
 
 **Files** under [`config/trinkets/`](Configuration): `races/dragon.cfg`, `items/dragon_eye.cfg`.
 

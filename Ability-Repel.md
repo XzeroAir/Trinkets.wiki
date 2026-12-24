@@ -10,7 +10,10 @@ You can leave [Magnetic](Ability-Magnetic) on while repelling projectiles.
 
 ## Configuration
 
-Set the push strength, range, interval, MP cost and filter. Repelling and collection use separate lists.
+- **Push:** Set how strongly the field pushes projectiles and how often it acts.
+- **Range:** Set horizontal and vertical reach separately. Defaults: 12 blocks horizontally and 6 vertically.
+- **Filter:** Choose which projectiles to include or exclude. This is separate from the [collection filter](Ability-Magnetic).
+- **Mana:** Set the base cost and whether Magic Affinity affects it. The default is 10 MP per second before affinity.
 
 **File** under [`config/trinkets/`](Configuration): `items/polarized_stone.cfg`.
 

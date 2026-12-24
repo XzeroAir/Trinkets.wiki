@@ -12,7 +12,9 @@ Fairy flight costs no MP by default. Dragon flight costs 10 MP per second before
 
 ## Configuration
 
-Set the MP cost of sustained flight and whether Magic Affinity reduces it. Gliding and lift are separate under [Elytra Flight](Ability-Elytra-Style-Gliding).
+- **Flight cost:** Set the MP spent per second of sustained flight. Edit the race you use.
+- **Magic Affinity:** Choose whether higher affinity reduces that cost.
+- **Gliding and lift:** Use [Elytra Flight](Ability-Elytra-Style-Gliding) for these instead.
 
 **Files** under [`config/trinkets/`](Configuration): `races/dragon.cfg`, `races/fairy.cfg`.
 

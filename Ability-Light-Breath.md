@@ -8,7 +8,12 @@ Select a Light Dragon in the Race Selection Menu if your pack offers it. Hold **
 
 ## Configuration
 
-Under Elements > Light, set damage, MP cost, Magic Affinity scaling, charge interval, sound volume and pitch.
+Open **Elements > Light**.
+
+- **Charge interval:** Set how often the shot builds charge.
+- **Damage:** Set the attack’s damage.
+- **Mana:** Set the MP cost and whether Magic Affinity affects it.
+- **Sound:** Adjust volume and pitch.
 
 **File** under [`config/trinkets/`](Configuration): `races/dragon.cfg`.
 

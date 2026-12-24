@@ -15,7 +15,11 @@ If you run short of mana, the bolt uses what you have and deals proportionally l
 
 ## Configuration
 
-Set damage, charge time, MP cost and Magic Affinity scaling. The Arcing Orb and Lightning Dragon have independent values.
+The Arcing Orb and Lightning Dragon have independent settings. Edit the source you use.
+
+- **Charge time:** Set how long it takes to reach full power.
+- **Damage:** Set the bolt’s attack damage.
+- **Mana:** Set the MP cost and whether Magic Affinity reduces it.
 
 **Files** under [`config/trinkets/`](Configuration): `items/arcing_orb.cfg`, `races/dragon.cfg`.
 

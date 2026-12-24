@@ -8,9 +8,12 @@ Grants 100% Lightning resistance. The Lightning Dragon's Eye protects against Li
 
 ## Configuration
 
-For older race configs, check that Lightning Immunity is enabled under **Elements > Lightning > Abilities**.
+Open **Elements > Lightning > Abilities > Lightning Immunity** in the race file. In older configurations, check that the ability is enabled. For equipment, edit the item file instead.
 
-Set the protection mode and amount under **Protection**. If the mode permits healing, choose how to calculate excess resistance. The Lightning form has separate [damage rules](Elements) under **Elements > Lightning > Damage Types**.
+- **Protection Mode:** Choose resistance, immunity or a [healing mode](Ability-Elemental-Protection#configuration).
+- **Resistance Percentage:** The default is 100% Lightning resistance. A weakness can lower your total.
+- **Overheal Basis:** For healing from excess resistance, choose whether armor reduces the healing.
+- **Damage Types:** Use **Elements > Lightning > Damage Types** for the form’s separate [damage rules](Elements).
 
 **Files** under [`config/trinkets/`](Configuration): `races/<race>.cfg`, `items/dragon_eye.cfg`.
 

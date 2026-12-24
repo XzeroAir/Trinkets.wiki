@@ -8,7 +8,9 @@ Reduces damage from falls and kinetic impacts by 75%. You still take a quarter o
 
 ## Configuration
 
-Set the damage multiplier, MP cost and Magic Affinity scaling. A multiplier of 0.25 leaves a quarter of the damage.
+- **Damage multiplier:** The default `0.25` leaves a quarter of the fall and kinetic impact damage.
+- **Mana:** Set the MP cost of the protection.
+- **Magic Affinity:** Choose whether affinity affects the cost.
 
 **File** under [`config/trinkets/`](Configuration): `items/greater_inertia.cfg`.
 

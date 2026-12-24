@@ -12,7 +12,8 @@ Requires [Enhanced Visuals](https://www.curseforge.com/minecraft/mc-mods/enhance
 
 ## Configuration
 
-Enabled by default. You can toggle this effect in the Enhanced Visuals settings for each source listed above.
+- **Default:** Enabled.
+- **Enhanced Visuals:** Open the settings for the item or race providing this ability. Toggle suppression of water blur there.
 
 **File** under [`config/trinkets/`](Configuration): `items/sea_stone.cfg`.
 

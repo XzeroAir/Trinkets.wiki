@@ -14,7 +14,11 @@ A full charge takes 3 seconds. Its base cost is 200 MP, so an Elf with 2 Magic A
 
 ## Configuration
 
-Set the charge time, MP cost, damage scaling and whether the shot explodes. Bow weights and exclusions let a pack treat individual bows differently.
+- **Charge time:** Set how long a power shot takes to prepare. The default is 60 ticks before draw weight adjustments.
+- **Bow weights:** Set a fallback weight and give individual bows their own weights. Exclude bows that shouldn’t use power shots.
+- **Damage:** Adjust the minimum multiplier and how much a charged shot gains from mana.
+- **Mana:** Set the MP cost and whether Magic Affinity reduces it.
+- **Explosion:** Turn off the impact explosion without disabling power shots.
 
 **File** under [`config/trinkets/`](Configuration): `races/elf.cfg`.
 

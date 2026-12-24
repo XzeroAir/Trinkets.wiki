@@ -12,7 +12,8 @@ The Snowie variant can save you from a lethal hit and restore your health. The n
 
 ## Configuration
 
-The main file's **Server Settings > Misc Settings > Blessings** list controls the special Snowie behavior. The 1 in 100 chance is fixed.
+- **Blessings list:** Edit **Server Settings > Misc Settings > Blessings** in the main file. With no custom list, Snowie has the special blessing.
+- **Trigger chance:** Fixed at 1 in 100. Changing the list doesn’t change the odds.
 
 **File** under [`config/trinkets/`](Configuration): `Trinkets_And_Baubles.cfg`.
 

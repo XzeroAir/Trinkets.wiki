@@ -8,7 +8,12 @@ Grants 100% Void resistance by default. The Ender Dragon's breath cloud deals bo
 
 ## Configuration
 
-Under **Elements > Void > Abilities**, open Void Immunity to change the protection mode, amount and healing from excess resistance. See [Damage and Resistance](Elements) for how these settings interact.
+Open **Elements > Void > Abilities > Void Immunity** in the race file.
+
+- **Protection Mode:** Choose resistance, immunity or a [healing mode](Ability-Elemental-Protection#configuration).
+- **Resistance Percentage:** The default is 100% Void resistance. A weakness can lower your total.
+- **Overheal Basis:** For healing from excess resistance, choose whether armor reduces the healing.
+- **Damage Types:** Use **Elements > Void > Damage Types** for the form’s separate [damage rules](Elements).
 
 **File** under [`config/trinkets/`](Configuration): `races/<race>.cfg`.
 

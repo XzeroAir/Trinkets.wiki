@@ -10,7 +10,9 @@ This is separate from the healing you can receive when you take Dark damage with
 
 ## Configuration
 
-Set the chance and duration of Wither, how much health you leech and whether to use true leech.
+- **Wither:** The default chance of `5` means 1 in 5 against a target without Wither. Set it to `0` to disable the effect. The default duration is 40 ticks.
+- **Healing limit:** Normally you recover at most 2 health points per eligible hit, never more than the damage dealt.
+- **True leech:** Enable this to heal for the damage dealt instead of applying the healing limit.
 
 **File** under [`config/trinkets/`](Configuration): `items/wither_ring.cfg`.
 

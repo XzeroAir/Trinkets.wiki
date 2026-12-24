@@ -10,7 +10,10 @@ A full charge has a base cost of 15 MP, or **20 MP** at the usual Taurus affinit
 
 ## Configuration
 
-Adjust charge time, minimum and maximum speed, damage, MP cost and Magic Affinity scaling.
+- **Charge time:** Set how long it takes to reach full charge.
+- **Speed:** Adjust the minimum and maximum dash speeds independently.
+- **Damage:** Set the damage dealt to enemies in your path.
+- **Mana:** Set the full-charge cost (15 MP by default) and whether Magic Affinity scales it.
 
 **File** under [`config/trinkets/`](Configuration): `races/taurus.cfg`.
 

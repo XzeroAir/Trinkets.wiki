@@ -12,9 +12,13 @@ Grants 100% Fire resistance against damage such as fire and lava. Check your tot
 
 ## Configuration
 
-For older race configs, check that Fire Immunity is enabled under **Elements > Fire > Abilities**.
+Open **Elements > Fire > Abilities > Fire Immunity** in the race file. In older configurations, check that the ability is enabled. For equipment, edit the item file instead.
 
-Set the protection mode and amount under **Protection**. If the mode permits healing, choose how to calculate excess resistance. The Fire form has separate [damage rules](Elements) under **Elements > Fire > Damage Types**.
+- **Protection Mode:** Choose resistance, immunity or a [healing mode](Ability-Elemental-Protection#configuration).
+- **Resistance Percentage:** The default is 100% Fire resistance. A weakness can lower your total.
+- **Overheal Basis:** For healing from excess resistance, choose whether armor reduces the healing.
+- **Duration:** Sets the duration of the Fire Resistance potion effect, not the amount of Fire resistance.
+- **Damage Types:** Use **Elements > Fire > Damage Types** for the form’s separate [damage rules](Elements).
 
 **Files** under [`config/trinkets/`](Configuration): `races/<race>.cfg`, `items/dragon_eye.cfg`.
 

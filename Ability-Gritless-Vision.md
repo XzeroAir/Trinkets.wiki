@@ -12,7 +12,8 @@ Requires [Enhanced Visuals](https://www.curseforge.com/minecraft/mc-mods/enhance
 
 ## Configuration
 
-Disabled by default. You can toggle this effect in the Enhanced Visuals settings for each source listed above.
+- **Default:** Disabled.
+- **Enhanced Visuals:** Open the settings for the item or race providing this ability. Toggle suppression of fire and smoke particles there.
 
 **Files** under [`config/trinkets/`](Configuration): `races/dragon.cfg`, `items/dragon_eye.cfg`.
 

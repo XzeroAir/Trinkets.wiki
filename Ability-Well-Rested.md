@@ -8,7 +8,8 @@ Hold or equip the Teddy Bear and sleep through the night. When you wake up you g
 
 ## Configuration
 
-Edit the sleep bonus list and decide whether to choose bonuses at random. Use [effect IDs](Potion-Effects) for the entries.
+- **Sleep bonuses:** Edit the list of effects granted after sleeping. Use [effect IDs](Potion-Effects) in the entries.
+- **Random selection:** Leave this at `0` for the full list. A positive number sets how many random picks to make.
 
 **File** under [`config/trinkets/`](Configuration): `items/teddy_bear.cfg`.
 

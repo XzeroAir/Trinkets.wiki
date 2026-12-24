@@ -26,7 +26,13 @@ An attack can have more than one damage type. For example, a guardian beam deals
 
 ## Configuration
 
-Choose the protection mode, amount and how excess resistance is converted to healing under the individual element's **Abilities > Protection** settings. Wood uses Damage Types instead.
+For a race, open **Elements**, choose the element, then open **Abilities** and select the matching immunity. The settings below are under **Protection**. For equipment, use the file listed on the individual ability page.
+
+- **Protection Mode:** `RESISTANCE` reduces damage. `IMMUNITY` blocks it even if you have a weakness.
+- **Healing modes:** `RESISTANCE_WITH_OVERHEAL` lets resistance above 100% heal you. `CONVERSION` turns a share of incoming damage directly into health.
+- **Resistance Percentage:** Set the resistance bonus or the share converted to health. Conversion caps at 100%. Immunity ignores this value.
+- **Overheal Basis:** In `RESISTANCE_WITH_OVERHEAL` mode, `ARMOR` lets armor reduce healing. `INCOMING` uses the damage before armor. This setting does not affect conversion.
+- **Damage Types:** Edit the form’s [damage rules](Elements) separately from the ability, including for Wood.
 
 **File** under [`config/trinkets/`](Configuration): `races/<race>.cfg`.
 

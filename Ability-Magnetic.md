@@ -10,7 +10,11 @@ Hold the Aux key with the magnet key to toggle [Repelling Force](Ability-Repel) 
 
 ## Configuration
 
-Set pull strength, scan interval, range, MP cost and the item filter. Instant pickup and experience collection have separate switches.
+- **Pull:** Set how strongly items move toward you and how often the stone scans.
+- **Range:** Adjust horizontal and vertical reach separately. Defaults: 12 blocks horizontally and 6 vertically.
+- **Item filter:** Choose which items to collect and whether the list includes or excludes them.
+- **Pickup:** Instant item pickup and instant experience pickup have separate switches. You can also stop collecting experience entirely.
+- **Mana:** Collection costs no MP by default. If you add a cost, choose whether Magic Affinity affects it.
 
 **File** under [`config/trinkets/`](Configuration): `items/polarized_stone.cfg`.
 

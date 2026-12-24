@@ -8,7 +8,10 @@ You take no fall damage by default. Landing after a fall makes you bounce. Hold 
 
 ## Configuration
 
-Adjust bounce strength, the minimum fall and repeat bounce, the speed cap and how much fall damage remains.
+- **First bounce:** Set how far you must fall. By default, falls of 2 blocks or less won’t start a bounce.
+- **Bounce height:** Tune the base strength and how much extra lift a longer fall gives you.
+- **Speed limits:** Cap upward speed and set the minimum speed for another bounce.
+- **Fall damage:** The default multiplier of `0` prevents fall damage.
 
 **File** under [`config/trinkets/`](Configuration): `races/slime.cfg`.
 
