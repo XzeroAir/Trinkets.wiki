@@ -2,23 +2,15 @@
 
 [Home](Home) / [Races](Races)
 
-Human is the usual starting race. A Human potion temporarily suppresses another form without removing the transformation underneath it.
+Humans are the familiar adventurers of Minecraft. They keep the appearance of your player skin and the usual player proportions. When a race is described as half size or twice as tall, it’s a Human they’re being compared with.
 
-**Race registry ID:** `xat:human`
+Human is the usual starting race. A Neutral Human has no built-in abilities, size changes or elemental defenses. You can still get abilities from equipment without changing race.
 
-[Change form](#how-to-change-form) · [Abilities](#abilities) · [Default stats](#default-stats-neutral) · [Elemental forms](#elemental-forms)
+An elemental Human keeps the same size and mana pool but gains protection tied to an element. If you just want to return to Human briefly, a Human potion suppresses your current transformation without erasing it.
 
-## How to change form
+[Default stats](#default-stats) · [Abilities](#abilities) · [Elemental forms](#elemental-forms) · [Resistances](#resistances) · [Change form](#how-to-change-form) · [Mod compatibility](#mod-compatibility)
 
-Take off your transformation ring and let any race potion expire. If a consumable changed your race, use [Restoration Serum](Transformation-Consumables#restoration-serum) to return to your original race. That is usually Human, unless you started as another race.
-
-## Abilities
-
-The ordinary Human form has no racial abilities. Equipped trinkets still work.
-
-[Elemental forms](Elemental-Forms) can change your resistances.
-
-## Default stats (Neutral)
+## Default stats
 
 | Stat | Value |
 | --- | --- |
@@ -26,27 +18,51 @@ The ordinary Human form has no racial abilities. Equipped trinkets still work.
 | Maximum MP | 100 |
 | Magic Affinity | 1 |
 
-These values are for the base form before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+These values apply to all Human forms before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+
+## Abilities
+
+The ordinary Human form has no racial abilities. Equipped trinkets still work.
 
 ## Elemental forms
 
-The percentages below come from the form itself. The last column lists separate abilities that can add protection. See [Elemental Forms](Elemental-Forms) for how to choose a form and [Damage and Resistance](Elements) for how bonuses combine.
+Your size and stats stay the same. A Fire Human resists 20% of Fire damage without gaining Fire Immunity or Fire Breath.
 
-| Form | Racial resistance | Weakness | Added abilities |
+### Resistances
+
+These resistances come from the form itself. The matching [elemental ability](Ability-Elemental-Protection) is available in the configuration but off by default. Neutral has no racial damage modifiers.
+
+| Form | Matching resistance | Other resistances | Weakness |
 | --- | --- | --- | --- |
-| [Air](Air-Forms) | Air 20% | None | [Air Immunity](Ability-Air-Immunity) |
-| [Dark](Dark-Forms) | Dark 20% | None | [Dark Immunity](Ability-Dark-Immunity) |
-| [Earth](Earth-Forms) | Earth 20% | None | [Earth Immunity](Ability-Earth-Immunity) |
-| [Fire](Fire-Forms) | Fire 20% | None | [Fire Immunity](Ability-Fire-Immunity) |
-| [Ice](Ice-Forms) | Ice 20% | None | [Ice Immunity](Ability-Ice-Immunity) |
-| [Light](Light-Forms) | Light 20% | None | [Light Immunity](Ability-Light-Immunity) |
-| [Lightning](Lightning-Forms) | Lightning 20% | None | [Lightning Immunity](Ability-Lightning-Immunity) |
-| [Poison](Poison-Forms) | Poison 20% | None | [Poison Immunity](Ability-Poison-Immunity) |
-| [Void](Void-Forms) | Void 20% | None | [Void Immunity](Ability-Void-Immunity) |
-| [Water](Water-Forms) | Water 20% | None | [Water Immunity](Ability-Water-Immunity) |
-| [Wood](Wood-Forms) | Wood 20%, Water 20% | Fire 10% | [Wood Immunity](Ability-Wood-Immunity) |
+| [Air](Air-Forms) | 20% | None | None |
+| [Dark](Dark-Forms) | 20% | None | None |
+| [Earth](Earth-Forms) | 20% | None | None |
+| [Fire](Fire-Forms) | 20% | None | None |
+| [Ice](Ice-Forms) | 20% | None | None |
+| [Light](Light-Forms) | 20% | None | None |
+| [Lightning](Lightning-Forms) | 20% | None | None |
+| [Poison](Poison-Forms) | 20% | None | None |
+| [Void](Void-Forms) | 20% | None | None |
+| [Water](Water-Forms) | 20% | None | None |
+| [Wood](Wood-Forms) | 20% | Water 20% | Fire 10% |
 
-**Configuration:** `config/trinkets/races/human.cfg` under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
+See [Damage and Resistance](Elements) for mixed damage and equipment bonuses.
+
+## How to change form
+
+Take off your transformation ring and let any race potion expire. If a consumable changed your race, use [Restoration Serum](Transformation-Consumables#restoration-serum) to return to your original race. That is usually Human, unless you started as another race.
+
+For an elemental form, use the [Race Selection Menu](Elemental-Forms) if your server allows it.
+
+## Configuration
+
+**Race registry ID:** `xat:human`
+
+Open `config/trinkets/races/human.cfg` and look under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
+
+## Mod compatibility
+
+- **[Distinct Damage Descriptions](Mod-Compatibility):** When its compatibility setting is active, typed defenses replace the resistance table above. Excess resistance no longer heals you.
 
 ---
 

@@ -2,7 +2,7 @@
 
 [Home](Home) / [Abilities](Abilities)
 
-**Provided by:** [Air Forms](Air-Forms)
+**Provided by:** Configurable; off by default
 
 Grants 100% Air resistance by default. Your [racial resistance](Air-Forms) and weaknesses also count toward the total shown in the Elements tab.
 

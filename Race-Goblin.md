@@ -2,25 +2,15 @@
 
 [Home](Home) / [Races](Races)
 
-A Goblin can climb walls or ride a tamed wolf. Aim at your own adult wolf and press **Race: Active** to mount it. Right-clicking still tells it to sit or stand.
+Goblins are small, sharp-eared creatures often cast as mischievous troublemakers in folklore. At half the height of a Human, a Goblin in Trinkets and Baubles looks right at home on the back of a wolf.
 
-**Race registry ID:** `xat:goblin`
+You can climb a wall to escape a fight or ride your own wolf back into it. While mounted, you direct the wolf’s attacks as well as its movement.
 
-[Change form](#how-to-change-form) · [Abilities](#abilities) · [Default stats](#default-stats-neutral) · [Elemental forms](#elemental-forms) · [Mod compatibility](#mod-compatibility)
+A Goblin moves faster and hits harder than a Human, but has only six hearts.
 
-## How to change form
+[Default stats](#default-stats) · [Abilities](#abilities) · [Elemental forms](#elemental-forms) · [Resistances](#resistances) · [Change form](#how-to-change-form) · [Mod compatibility](#mod-compatibility)
 
-- While equipped: [Ring of the Goblins](Transformation-Rings) · [Recipe](Transformation-Rings#ring-of-the-goblins)
-- Temporary: [Goblin potion](Potions#temporary-transformations)
-- Lasting: [Goblin Soup](Transformation-Consumables) · [Recipe](Transformation-Consumables#goblin-soup)
-
-## Abilities
-
-[Climbing](Ability-Climbing), [Wolf Rider](Ability-Wolf-Riding)
-
-[Elemental forms](Elemental-Forms) can change your resistances.
-
-## Default stats (Neutral)
+## Default stats
 
 | Stat | Value |
 | --- | --- |
@@ -33,33 +23,56 @@ A Goblin can climb walls or ride a tamed wolf. Aim at your own adult wolf and pr
 | Luck | +1 |
 | Swim speed | +10% |
 
-These values are for the base form before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+These values apply to all Goblin forms before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+
+## Abilities
+
+- [Climbing](Ability-Climbing) lets you climb by jumping against a wall and moving into it. Hold Sneak to stay at the same height.
+- [Wolf Rider](Ability-Wolf-Riding) turns your tamed adult wolf into an Alpha Wolf while you ride it. Aim at it and press **Race: Active** to mount, then press again to order an attack. Right-click still tells it to sit or stand.
 
 ## Elemental forms
 
-Unlike the Neutral form, these variants do not have the base racial modifiers to attack damage, luck, maximum health, movement speed and swim speed.
+Every Goblin keeps six hearts, the same speed and damage bonuses, Climbing and Wolf Rider. Your element changes your resistances and weaknesses.
 
-The percentages below come from the form itself. The last column lists separate abilities that can add protection. See [Elemental Forms](Elemental-Forms) for how to choose a form and [Damage and Resistance](Elements) for how bonuses combine.
+### Resistances
 
-| Form | Racial resistance | Weakness | Added abilities |
+These resistances come from the form itself. The matching [elemental ability](Ability-Elemental-Protection) is available in the configuration but off by default. Neutral has no racial damage modifiers.
+
+| Form | Matching resistance | Other resistances | Weakness |
 | --- | --- | --- | --- |
-| [Air](Air-Forms) | Air 20% | Void 10% | [Air Immunity](Ability-Air-Immunity) |
-| [Dark](Dark-Forms) | Dark 20% | Light 10% | [Dark Immunity](Ability-Dark-Immunity) |
-| [Earth](Earth-Forms) | Earth 20% | Water 10% | [Earth Immunity](Ability-Earth-Immunity) |
-| [Fire](Fire-Forms) | Fire 20% | Ice 10% | [Fire Immunity](Ability-Fire-Immunity) |
-| [Ice](Ice-Forms) | Ice 20% | Fire 10% | [Ice Immunity](Ability-Ice-Immunity) |
-| [Light](Light-Forms) | Light 20% | Dark 10% | [Light Immunity](Ability-Light-Immunity) |
-| [Lightning](Lightning-Forms) | Lightning 20% | Earth 10% | [Lightning Immunity](Ability-Lightning-Immunity) |
-| [Poison](Poison-Forms) | Poison 20% | Water 10% | [Poison Immunity](Ability-Poison-Immunity) |
-| [Void](Void-Forms) | Void 20% | None | [Void Immunity](Ability-Void-Immunity) |
-| [Water](Water-Forms) | Water 20% | Lightning 10% | [Water Immunity](Ability-Water-Immunity) |
-| [Wood](Wood-Forms) | Wood 20%, Water 20% | Fire 10% | [Wood Immunity](Ability-Wood-Immunity) |
+| [Air](Air-Forms) | 20% | None | Void 10% |
+| [Dark](Dark-Forms) | 20% | None | Light 10% |
+| [Earth](Earth-Forms) | 20% | None | Water 10% |
+| [Fire](Fire-Forms) | 20% | None | Ice 10% |
+| [Ice](Ice-Forms) | 20% | None | Fire 10% |
+| [Light](Light-Forms) | 20% | None | Dark 10% |
+| [Lightning](Lightning-Forms) | 20% | None | Earth 10% |
+| [Poison](Poison-Forms) | 20% | None | Water 10% |
+| [Void](Void-Forms) | 20% | None | None |
+| [Water](Water-Forms) | 20% | None | Lightning 10% |
+| [Wood](Wood-Forms) | 20% | Water 20% | Fire 10% |
 
-**Configuration:** `config/trinkets/races/goblin.cfg` under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
+See [Damage and Resistance](Elements) for mixed damage and equipment bonuses.
+
+## How to change form
+
+- While equipped: [Ring of the Goblins](Transformation-Rings) · [Recipe](Transformation-Rings#ring-of-the-goblins)
+- Temporary: [Goblin potion](Potions#temporary-transformations)
+- Lasting: [Goblin Soup](Transformation-Consumables) · [Recipe](Transformation-Consumables#goblin-soup)
+
+For an elemental form, use the [Race Selection Menu](Elemental-Forms) if your server allows it.
+
+## Configuration
+
+**Race registry ID:** `xat:goblin`
+
+Open `config/trinkets/races/goblin.cfg` and look under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
 
 ## Mod compatibility
 
 - **[Wolf Armor and Storage](https://www.curseforge.com/minecraft/mc-mods/wolf-armor-and-storage):** With [Wolf Rider](Ability-Wolf-Riding), your wolf keeps the armor and toughness from its gear while you ride it as an Alpha Wolf. The optional Alpha Wolf Armor Mixin makes the armor and backpack visible while mounted.
+
+- **[Distinct Damage Descriptions](Mod-Compatibility):** When its compatibility setting is active, typed defenses replace the resistance table above. Excess resistance no longer heals you.
 
 ---
 

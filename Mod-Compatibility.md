@@ -247,7 +247,7 @@ T&B checks for **Underwater Strider** (`somanyenchantments:underwaterstrider`) o
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry)
 
 - [Skilled Archer](Ability-Charged-Bow-Shot) assigns the wooden longbow a draw weight of 70 pounds by default, compared with 40 for a vanilla bow. Other bows use the fallback weight unless listed separately.
-- A [Neutral Titan](Race-Titan) gains **5% attack damage** with a wooden, stone, iron, gold or diamond greatsword in the main hand. This particular bonus does not apply to elemental Titans.
+- Every [Titan](Race-Titan) gains **5% attack damage** with a wooden, stone, iron, gold or diamond greatsword in the main hand, regardless of element.
 - Equipment rules can check a weapon's material, family or property, including **Two-Handed**. For example, a pack can target greatswords of several materials or every weapon with Two-Handed. A family match and a property match need not select the same weapons.
 
 ## Tough As Nails

@@ -2,13 +2,13 @@
 
 [Home](Home) / [Races](Races) / [Elemental Forms](Elemental-Forms)
 
-All Dark forms grant [Dark Immunity](Ability-Dark-Immunity) by default. The table shows racial resistances and weaknesses before the ability and equipment apply.
+Dark Dragons and Dark Slimes get 100% resistance from their damage rules. No race starts with [Dark Immunity](Ability-Dark-Immunity) enabled. A Slime needs more than 100% Dark resistance to heal from Dark damage.
 
 **Element registry ID:** `xat:dark`
 
 ## Race variants
 
-| Form | Racial resistance | Weakness |
+| Form | Default resistance | Weakness |
 | --- | --- | --- |
 | [Dark Dragon](Race-Dragon#elemental-forms) | Dark 100% | Light 50% |
 | [Dark Dwarf](Race-Dwarf#elemental-forms) | Dark 30%, Earth 10%, Fire 10% | Light 10% |
@@ -17,7 +17,7 @@ All Dark forms grant [Dark Immunity](Ability-Dark-Immunity) by default. The tabl
 | [Dark Fairy](Race-Fairy#elemental-forms) | Dark 50% | Light 50% |
 | [Dark Goblin](Race-Goblin#elemental-forms) | Dark 20% | Light 10% |
 | [Dark Human](Race-Human#elemental-forms) | Dark 20% | None |
-| [Dark Slime](Race-Slime#elemental-forms) | Dark 100% (healing) | Light 100% |
+| [Dark Slime](Race-Slime#elemental-forms) | Dark 100% | Light 100% |
 | [Dark Taurus](Race-Taurus#elemental-forms) | Dark 10% | None |
 | [Dark Titan](Race-Titan#elemental-forms) | Dark 80% | Light 40% |
 

@@ -2,7 +2,7 @@
 
 [Home](Home) / [Races](Races) / [Elemental Forms](Elemental-Forms)
 
-All Lightning forms grant [Lightning Immunity](Ability-Lightning-Immunity) by default. The table shows racial resistances and weaknesses before the ability and equipment apply.
+Lightning Dragons get 100% resistance from [Lightning Immunity](Ability-Lightning-Immunity). Lightning Slimes get 100% from their damage rules. A Slime needs more than 100% Lightning resistance to heal from Lightning damage.
 
 **Element registry ID:** `xat:lightning`
 
@@ -10,7 +10,7 @@ All Lightning forms grant [Lightning Immunity](Ability-Lightning-Immunity) by de
 
 ## Race variants
 
-| Form | Racial resistance | Weakness |
+| Form | Default resistance | Weakness |
 | --- | --- | --- |
 | [Lightning Dragon](Race-Dragon#elemental-forms) | Lightning 100% | Earth 50% |
 | [Lightning Dwarf](Race-Dwarf#elemental-forms) | Lightning 30%, Earth 10%, Fire 10% | Earth 10% |
@@ -19,7 +19,7 @@ All Lightning forms grant [Lightning Immunity](Ability-Lightning-Immunity) by de
 | [Lightning Fairy](Race-Fairy#elemental-forms) | Lightning 50% | Earth 50% |
 | [Lightning Goblin](Race-Goblin#elemental-forms) | Lightning 20% | Earth 10% |
 | [Lightning Human](Race-Human#elemental-forms) | Lightning 20% | None |
-| [Lightning Slime](Race-Slime#elemental-forms) | Lightning 100% (healing) | Earth 100% |
+| [Lightning Slime](Race-Slime#elemental-forms) | Lightning 100% | Earth 100% |
 | [Lightning Taurus](Race-Taurus#elemental-forms) | Lightning 10% | None |
 | [Lightning Titan](Race-Titan#elemental-forms) | Lightning 80% | Earth 40% |
 

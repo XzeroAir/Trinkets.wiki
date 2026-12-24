@@ -2,9 +2,9 @@
 
 [Home](Home) / [Races](Races)
 
-Choose an element below to compare the same form across races, or choose a race to compare its forms. A Fire Fairy and a Fire Dragon both gain [Fire Immunity](Ability-Fire-Immunity), but only the Dragon gets [Fire Breath](Ability-Fire-Breath).
+Choose an element to compare races, or a race to compare its forms. A Fire Fairy resists 50% of Fire damage. A Fire Dragon gets 100% from [Fire Immunity](Ability-Fire-Immunity) and can use [Fire Breath](Ability-Fire-Breath).
 
-[Choosing a form](#choosing-a-form) · [Compare forms by race](#compare-forms-by-race) · [Compare forms by element](#compare-forms-by-element) · [Stats can change too](#stats-can-change-too) · [Reading the numbers](#reading-the-numbers)
+[Choosing a form](#choosing-a-form) · [Compare forms by race](#compare-forms-by-race) · [Compare forms by element](#compare-forms-by-element) · [Shared racial stats](#shared-racial-stats) · [Reading the numbers](#reading-the-numbers)
 
 ## Choosing a form
 
@@ -22,9 +22,9 @@ Each race page lists the eleven elemental alternatives to Neutral, with their st
 
 The default element is `xat:neutral`. Element IDs are separate from [race IDs](Races).
 
-Each listed element grants its matching immunity ability to every race by default. Racial damage rules apply separately. If an older config has an ability disabled, check **Elements > your element > Abilities** in the [race config](Configuration).
+Only Fire, Ice and Lightning Dragons have their matching protection ability enabled by default. Other races get their resistance from their own damage rules. To enable a separate ability, open **Elements > your element > Abilities** in the race config.
 
-| Element | Registry ID | Protection ability | Dragon breath |
+| Element | Registry ID | Configurable protection ability | Dragon breath |
 | --- | --- | --- | --- |
 | [Air Forms](Air-Forms) | `xat:air` | [Air Immunity](Ability-Air-Immunity) | None |
 | [Dark Forms](Dark-Forms) | `xat:dark` | [Dark Immunity](Ability-Dark-Immunity) | None |
@@ -40,13 +40,15 @@ Each listed element grants its matching immunity ability to every race by defaul
 
 Neutral Dragons use [Dragon Breath](Ability-Dragon-Breath). Ice Dragons also get [Frost Walker](Ability-Frost-Walker), and Lightning Dragons can charge a separate [lightning attack](Ability-Lightning-Bolt).
 
-## Stats can change too
+## Shared racial stats
 
-Each form uses its own set of attributes instead of adding to the Neutral list. For example, a Neutral Fairy starts with four hearts. A Fire Fairy keeps the Fairy mana bonuses but does not have that maximum health penalty. Check Stats after changing forms.
+By default, changing your element keeps your race’s stats and general abilities. A Fire Fairy still starts with four hearts, and a Wood Titan still has double reach. What changes are your resistances, weaknesses and any abilities tied to your element, such as Dragon breath attacks.
+
+Packs can customize each form’s **Attributes** list separately. Changing the Neutral list does not change the others. Check Stats to see the values your server uses.
 
 ## Reading the numbers
 
-A form's damage rules and its abilities are separate sources of [resistance](Elements). Check the Elements tab for your total after equipment. A weakness to the same type reduces it. Only protection that allows healing can turn excess resistance into health. For example, a Wood Slime has 100% Wood resistance from its race and another 100% from Wood Immunity. The excess can heal it.
+Check the Elements tab for your [resistance](Elements) after equipment and weaknesses. A Wood Slime starts with 100% Wood resistance. If equipment raises that to 150%, the extra 50% can heal it. All [Wood forms](Wood-Forms) can also heal from Water damage if their total Water resistance exceeds 100%.
 
 ---
 

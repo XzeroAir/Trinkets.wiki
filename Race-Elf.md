@@ -2,25 +2,15 @@
 
 [Home](Home) / [Races](Races)
 
-Elves can charge a bow shot beyond a normal draw. In forest biomes they also gain +20% movement speed, +50% attack speed and +20% jump strength on top of the modifiers below.
+Elves are a forest-dwelling people with long, pointed ears. From a distance you might mistake one for a Human of the same height, especially under a hood. In fantasy tales, few archers can rival an Elf on home ground.
 
-**Race registry ID:** `xat:elf`
+As an Elf, you can spend mana to charge a bow beyond its normal draw. A quick shot still works when an enemy is close. With time to aim, you can hold the draw for a stronger hit.
 
-[Change form](#how-to-change-form) · [Abilities](#abilities) · [Default stats](#default-stats-neutral) · [Elemental forms](#elemental-forms) · [Mod compatibility](#mod-compatibility)
+Forests give Elves an extra 20% movement speed, 50% attack speed and 20% jump strength. These bonuses apply to every Elf on top of the usual movement and attack speed bonuses.
 
-## How to change form
+[Default stats](#default-stats) · [Abilities](#abilities) · [Elemental forms](#elemental-forms) · [Resistances](#resistances) · [Change form](#how-to-change-form) · [Mod compatibility](#mod-compatibility)
 
-- While equipped: [Ring of the Elves](Transformation-Rings) · [Recipe](Transformation-Rings#ring-of-the-elves)
-- Temporary: [Elf potion](Potions#temporary-transformations)
-- Lasting: [Elf Sap](Transformation-Consumables) · [Recipe](Transformation-Consumables#elf-sap)
-
-## Abilities
-
-[Skilled Archer](Ability-Charged-Bow-Shot)
-
-[Elemental forms](Elemental-Forms) can change your resistances.
-
-## Default stats (Neutral)
+## Default stats
 
 | Stat | Value |
 | --- | --- |
@@ -30,33 +20,55 @@ Elves can charge a bow shot beyond a normal draw. In forest biomes they also gai
 | Attack speed | +30% |
 | Movement speed | +10% |
 
-These values are for the base form before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+These values apply to all Elf forms before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+
+## Abilities
+
+[Skilled Archer](Ability-Charged-Bow-Shot) activates when you sneak before drawing your bow. Keep sneaking until you hear the ready sound. At the default affinity, a full three-second charge with a vanilla bow costs 100 MP.
 
 ## Elemental forms
 
-Unlike the Neutral form, these variants do not have the base racial modifiers to attack speed and movement speed.
+Every Elf keeps Skilled Archer and the same speed bonuses, both in and out of forests. Your element changes your resistances and weaknesses.
 
-The percentages below come from the form itself. The last column lists separate abilities that can add protection. See [Elemental Forms](Elemental-Forms) for how to choose a form and [Damage and Resistance](Elements) for how bonuses combine.
+### Resistances
 
-| Form | Racial resistance | Weakness | Added abilities |
+These resistances come from the form itself. The matching [elemental ability](Ability-Elemental-Protection) is available in the configuration but off by default. Neutral has no racial damage modifiers.
+
+| Form | Matching resistance | Other resistances | Weakness |
 | --- | --- | --- | --- |
-| [Air](Air-Forms) | Air 30% | Void 10% | [Air Immunity](Ability-Air-Immunity) |
-| [Dark](Dark-Forms) | Dark 30% | Light 10% | [Dark Immunity](Ability-Dark-Immunity) |
-| [Earth](Earth-Forms) | Earth 30% | Water 10% | [Earth Immunity](Ability-Earth-Immunity) |
-| [Fire](Fire-Forms) | Fire 30% | Ice 10% | [Fire Immunity](Ability-Fire-Immunity) |
-| [Ice](Ice-Forms) | Ice 30% | Fire 10% | [Ice Immunity](Ability-Ice-Immunity) |
-| [Light](Light-Forms) | Light 30% | Dark 10% | [Light Immunity](Ability-Light-Immunity) |
-| [Lightning](Lightning-Forms) | Lightning 30% | Earth 10% | [Lightning Immunity](Ability-Lightning-Immunity) |
-| [Poison](Poison-Forms) | Poison 30% | Water 10% | [Poison Immunity](Ability-Poison-Immunity) |
-| [Void](Void-Forms) | Void 30% | None | [Void Immunity](Ability-Void-Immunity) |
-| [Water](Water-Forms) | Water 30% | Lightning 10% | [Water Immunity](Ability-Water-Immunity) |
-| [Wood](Wood-Forms) | Wood 30%, Water 30% | Fire 10% | [Wood Immunity](Ability-Wood-Immunity) |
+| [Air](Air-Forms) | 30% | None | Void 10% |
+| [Dark](Dark-Forms) | 30% | None | Light 10% |
+| [Earth](Earth-Forms) | 30% | None | Water 10% |
+| [Fire](Fire-Forms) | 30% | None | Ice 10% |
+| [Ice](Ice-Forms) | 30% | None | Fire 10% |
+| [Light](Light-Forms) | 30% | None | Dark 10% |
+| [Lightning](Lightning-Forms) | 30% | None | Earth 10% |
+| [Poison](Poison-Forms) | 30% | None | Water 10% |
+| [Void](Void-Forms) | 30% | None | None |
+| [Water](Water-Forms) | 30% | None | Lightning 10% |
+| [Wood](Wood-Forms) | 30% | Water 30% | Fire 10% |
 
-**Configuration:** `config/trinkets/races/elf.cfg` under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
+See [Damage and Resistance](Elements) for mixed damage and equipment bonuses.
+
+## How to change form
+
+- While equipped: [Ring of the Elves](Transformation-Rings) · [Recipe](Transformation-Rings#ring-of-the-elves)
+- Temporary: [Elf potion](Potions#temporary-transformations)
+- Lasting: [Elf Sap](Transformation-Consumables) · [Recipe](Transformation-Consumables#elf-sap)
+
+For an elemental form, use the [Race Selection Menu](Elemental-Forms) if your server allows it.
+
+## Configuration
+
+**Race registry ID:** `xat:elf`
+
+Open `config/trinkets/races/elf.cfg` and look under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
 
 ## Mod compatibility
 
 - **[Spartan Weaponry](https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry):** By default, [Skilled Archer](Ability-Charged-Bow-Shot) treats the wooden longbow as a 70-pound bow, compared with 40 pounds for a vanilla bow.
+
+- **[Distinct Damage Descriptions](Mod-Compatibility):** When its compatibility setting is active, typed defenses replace the resistance table above. Excess resistance no longer heals you.
 
 ---
 

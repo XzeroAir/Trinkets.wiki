@@ -2,7 +2,7 @@
 
 [Home](Home) / [Abilities](Abilities)
 
-**Provided by:** [Ice Forms](Ice-Forms), [Ice Dragon's Eye](Dragons-Eye)
+**Provided by:** [Ice Dragon](Ice-Forms), [Ice Dragon's Eye](Dragons-Eye)
 
 Grants 100% Ice resistance. This protects against Ice damage. Walking on water comes from [Frost Walker](Ability-Frost-Walker), a separate ability that Ice Dragons and the Ice Dragon's Eye also provide.
 

@@ -2,7 +2,7 @@
 
 [Home](Home) / [Abilities](Abilities)
 
-**Provided by:** [Void Forms](Void-Forms)
+**Provided by:** Configurable; off by default
 
 Grants 100% Void resistance by default. The Ender Dragon's breath cloud deals both Dark and Void damage. Your [racial resistance](Void-Forms) and weaknesses also count toward the total shown in the Elements tab.
 

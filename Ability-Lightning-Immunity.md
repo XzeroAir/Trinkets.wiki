@@ -2,7 +2,7 @@
 
 [Home](Home) / [Abilities](Abilities)
 
-**Provided by:** [Lightning Forms](Lightning-Forms), [Lightning Dragon's Eye](Dragons-Eye)
+**Provided by:** [Lightning Dragon](Lightning-Forms), [Lightning Dragon's Eye](Dragons-Eye)
 
 Grants 100% Lightning resistance. The Lightning Dragon's Eye protects against Lightning damage but does not let you [cast a lightning bolt](Ability-Lightning-Bolt).
 

@@ -2,7 +2,7 @@
 
 [Home](Home) / [Races](Races) / [Elemental Forms](Elemental-Forms)
 
-All Ice forms grant [Ice Immunity](Ability-Ice-Immunity) by default. The table shows racial resistances and weaknesses before the ability and equipment apply.
+Ice Dragons get 100% resistance from [Ice Immunity](Ability-Ice-Immunity). Ice Slimes get 100% from their damage rules. A Slime needs more than 100% Ice resistance to heal from Ice damage.
 
 **Element registry ID:** `xat:ice`
 
@@ -10,7 +10,7 @@ All Ice forms grant [Ice Immunity](Ability-Ice-Immunity) by default. The table s
 
 ## Race variants
 
-| Form | Racial resistance | Weakness |
+| Form | Default resistance | Weakness |
 | --- | --- | --- |
 | [Ice Dragon](Race-Dragon#elemental-forms) | Ice 100% | Fire 50% |
 | [Ice Dwarf](Race-Dwarf#elemental-forms) | Ice 30%, Earth 10%, Fire 10% | Fire 10% |
@@ -19,7 +19,7 @@ All Ice forms grant [Ice Immunity](Ability-Ice-Immunity) by default. The table s
 | [Ice Fairy](Race-Fairy#elemental-forms) | Ice 50% | Fire 50% |
 | [Ice Goblin](Race-Goblin#elemental-forms) | Ice 20% | Fire 10% |
 | [Ice Human](Race-Human#elemental-forms) | Ice 20% | None |
-| [Ice Slime](Race-Slime#elemental-forms) | Ice 100% (healing) | Fire 100% |
+| [Ice Slime](Race-Slime#elemental-forms) | Ice 100% | Fire 100% |
 | [Ice Taurus](Race-Taurus#elemental-forms) | Ice 10% | None |
 | [Ice Titan](Race-Titan#elemental-forms) | Ice 80% | Fire 40% |
 

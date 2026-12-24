@@ -2,27 +2,15 @@
 
 [Home](Home) / [Races](Races)
 
-Faelis climb walls and see in the dark. Leaving both hands empty when attacking adds 3.25 damage. The [Faelis Claw](Faelis-Claw) adds a separate chance to cause Bleed.
+Faelis are feline folk, a little smaller than Humans, with cat ears and a long tail. They share a cat’s fondness for high perches and milk.
 
-**Race registry ID:** `xat:faelis`
+As a Faelis, you can scale walls, fight barehanded and get a burst of speed and strength from milk. A Faelis jumps higher and moves faster than a Human, but heavy equipment cuts into both advantages.
 
-[Change form](#how-to-change-form) · [Abilities](#abilities) · [Default stats](#default-stats-neutral) · [Elemental forms](#elemental-forms)
+Leave both hands empty for an extra 3.25 melee damage. The [Faelis Claw](Faelis-Claw) adds a separate chance to cause Bleed. If you’re carrying a shield or a torch in your off hand, put it away before fighting barehanded.
 
-Heavy equipment reduces movement speed and jump strength. Check the weight on the item tooltip. Drinking milk grants Invigorated, temporarily increasing speed, attack damage and jump strength.
+[Default stats](#default-stats) · [Abilities](#abilities) · [Elemental forms](#elemental-forms) · [Resistances](#resistances) · [Change form](#how-to-change-form) · [Mod compatibility](#mod-compatibility)
 
-## How to change form
-
-- While equipped: [Ring of the Faelis](Transformation-Rings) · [Recipe](Transformation-Rings#ring-of-the-faelis)
-- Temporary: [Faelis potion](Potions#temporary-transformations)
-- Lasting: [Faelis Nip](Transformation-Consumables) · [Recipe](Transformation-Consumables#faelis-nip)
-
-## Abilities
-
-[Climbing](Ability-Climbing), [Night Vision](Ability-Night-Vision)
-
-[Elemental forms](Elemental-Forms) can change your resistances.
-
-## Default stats (Neutral)
+## Default stats
 
 | Stat | Value |
 | --- | --- |
@@ -40,29 +28,58 @@ Heavy equipment reduces movement speed and jump strength. Check the weight on th
 | Reach | -10% |
 | Swim speed | +30% |
 
-These values are for the base form before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+These values apply to all Faelis forms before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+
+## Abilities
+
+- [Climbing](Ability-Climbing) lets you scale a wall by jumping and moving into it. Hold Sneak to stay in place.
+- [Night Vision](Ability-Night-Vision) is **off by default** for Faelis. A server can enable it for the race, or you can get it from equipment.
 
 ## Elemental forms
 
-Unlike the Neutral form, these variants do not have the base racial modifiers to armor toughness, attack damage, attack speed, jump, luck, maximum health, movement speed, reach, step height and swim speed.
+Every Faelis keeps the same stats and climbing ability. Milk gives you the same boost, and heavy equipment still slows you down and reduces your jump strength.
 
-The percentages below come from the form itself. The last column lists separate abilities that can add protection. See [Elemental Forms](Elemental-Forms) for how to choose a form and [Damage and Resistance](Elements) for how bonuses combine.
+### Resistances
 
-| Form | Racial resistance | Weakness | Added abilities |
+These resistances come from the form itself. The matching [elemental ability](Ability-Elemental-Protection) is available in the configuration but off by default. Neutral has no racial damage modifiers.
+
+| Form | Matching resistance | Other resistances | Weakness |
 | --- | --- | --- | --- |
-| [Air](Air-Forms) | Air 10% | Void 10% | [Air Immunity](Ability-Air-Immunity) |
-| [Dark](Dark-Forms) | Dark 10% | Light 10% | [Dark Immunity](Ability-Dark-Immunity) |
-| [Earth](Earth-Forms) | Earth 10% | Water 10% | [Earth Immunity](Ability-Earth-Immunity) |
-| [Fire](Fire-Forms) | Fire 10% | Ice 10% | [Fire Immunity](Ability-Fire-Immunity) |
-| [Ice](Ice-Forms) | Ice 10% | Fire 10% | [Ice Immunity](Ability-Ice-Immunity) |
-| [Light](Light-Forms) | Light 10% | Dark 10% | [Light Immunity](Ability-Light-Immunity) |
-| [Lightning](Lightning-Forms) | Lightning 10% | Earth 10% | [Lightning Immunity](Ability-Lightning-Immunity) |
-| [Poison](Poison-Forms) | Poison 10% | Water 10% | [Poison Immunity](Ability-Poison-Immunity) |
-| [Void](Void-Forms) | Void 10% | None | [Void Immunity](Ability-Void-Immunity) |
-| [Water](Water-Forms) | Water 10% | Lightning 10% | [Water Immunity](Ability-Water-Immunity) |
-| [Wood](Wood-Forms) | Wood 10%, Water 10% | Fire 10% | [Wood Immunity](Ability-Wood-Immunity) |
+| [Air](Air-Forms) | 10% | None | Void 10% |
+| [Dark](Dark-Forms) | 10% | None | Light 10% |
+| [Earth](Earth-Forms) | 10% | None | Water 10% |
+| [Fire](Fire-Forms) | 10% | None | Ice 10% |
+| [Ice](Ice-Forms) | 10% | None | Fire 10% |
+| [Light](Light-Forms) | 10% | None | Dark 10% |
+| [Lightning](Lightning-Forms) | 10% | None | Earth 10% |
+| [Poison](Poison-Forms) | 10% | None | Water 10% |
+| [Void](Void-Forms) | 10% | None | None |
+| [Water](Water-Forms) | 10% | None | Lightning 10% |
+| [Wood](Wood-Forms) | 10% | Water 10% | Fire 10% |
 
-**Configuration:** `config/trinkets/races/faelis.cfg` under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
+See [Damage and Resistance](Elements) for mixed damage and equipment bonuses.
+
+## How to change form
+
+- While equipped: [Ring of the Faelis](Transformation-Rings) · [Recipe](Transformation-Rings#ring-of-the-faelis)
+- Temporary: [Faelis potion](Potions#temporary-transformations)
+- Lasting: [Faelis Nip](Transformation-Consumables) · [Recipe](Transformation-Consumables#faelis-nip)
+
+For an elemental form, use the [Race Selection Menu](Elemental-Forms) if your server allows it.
+
+## Equipment and milk
+
+Heavy equipment reduces movement speed and jump strength. Check the weight on the item tooltip. Drinking milk grants Invigorated, temporarily increasing speed, attack damage and jump strength.
+
+## Configuration
+
+**Race registry ID:** `xat:faelis`
+
+Open `config/trinkets/races/faelis.cfg` and look under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
+
+## Mod compatibility
+
+- **[Distinct Damage Descriptions](Mod-Compatibility):** When its compatibility setting is active, typed defenses replace the resistance table above. Excess resistance no longer heals you.
 
 ---
 

@@ -2,7 +2,9 @@
 
 [Home](Home) / [Races](Races) / [Elemental Forms](Elemental-Forms)
 
-All Water forms grant [Water Immunity](Ability-Water-Immunity) by default. Resistance to Water damage doesn’t supply air. You still need a way to breathe underwater, such as [Water Affinity](Ability-Water-Affinity) from the [Stone of the Sea](Stone-of-the-Sea).
+Water Dragons and Water Slimes get 100% resistance from their damage rules. No race starts with [Water Immunity](Ability-Water-Immunity) enabled. A Slime needs more than 100% Water resistance to heal from Water damage.
+
+Resistance to Water damage doesn’t supply air. You still need a way to breathe underwater, such as [Water Affinity](Ability-Water-Affinity) from the [Stone of the Sea](Stone-of-the-Sea).
 
 **Element registry ID:** `xat:water`
 
@@ -12,7 +14,7 @@ The table shows racial resistances and weaknesses before the ability and equipme
 
 ## Race variants
 
-| Form | Racial resistance | Weakness |
+| Form | Default resistance | Weakness |
 | --- | --- | --- |
 | [Water Dragon](Race-Dragon#elemental-forms) | Water 100% | Lightning 50% |
 | [Water Dwarf](Race-Dwarf#elemental-forms) | Water 30%, Earth 10%, Fire 10% | Lightning 10% |
@@ -21,7 +23,7 @@ The table shows racial resistances and weaknesses before the ability and equipme
 | [Water Fairy](Race-Fairy#elemental-forms) | Water 50% | Lightning 50% |
 | [Water Goblin](Race-Goblin#elemental-forms) | Water 20% | Lightning 10% |
 | [Water Human](Race-Human#elemental-forms) | Water 20% | None |
-| [Water Slime](Race-Slime#elemental-forms) | Water 100% (healing) | Lightning 100% |
+| [Water Slime](Race-Slime#elemental-forms) | Water 100% | Lightning 100% |
 | [Water Taurus](Race-Taurus#elemental-forms) | Water 10% | None |
 | [Water Titan](Race-Titan#elemental-forms) | Water 80% | Lightning 40% |
 

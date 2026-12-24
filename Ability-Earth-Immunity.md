@@ -2,7 +2,7 @@
 
 [Home](Home) / [Abilities](Abilities)
 
-**Provided by:** [Earth Forms](Earth-Forms)
+**Provided by:** Configurable; off by default
 
 Grants 100% Earth resistance by default. Your [racial resistance](Earth-Forms) and weaknesses also count toward the total shown in the Elements tab.
 

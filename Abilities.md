@@ -32,7 +32,7 @@ A [transformation ring](Transformation-Rings) grants the abilities of its race w
 | [Linked Vitality](Ability-Linked-Vitality) | [Linking Locket](Linking-Locket) |
 | [Magnetic](Ability-Magnetic) | [Polarized Stone](Polarized-Stone) |
 | [Mending Bloom](Ability-Mending-Bloom) | [Fairy](Race-Fairy) |
-| [Night Vision](Ability-Night-Vision) | [Dragon](Race-Dragon), [Faelis](Race-Faelis), [Ring of Enchanted Eyes](Ring-of-Enchanted-Eyes), [Dragon's Eye](Dragons-Eye) |
+| [Night Vision](Ability-Night-Vision) | [Dragon](Race-Dragon), [Faelis](Race-Faelis) (off by default), [Ring of Enchanted Eyes](Ring-of-Enchanted-Eyes), [Dragon's Eye](Dragons-Eye) |
 | [Open Ender Chest](Ability-Ender-Chest) | [Ender Queen's Crown](Ender-Queens-Crown) |
 | [Repelling Force](Ability-Repel) | [Polarized Stone](Polarized-Stone) |
 | [Safe Guard](Ability-Safe-Guard) | [Shield of Honor](Shield-of-Honor) |
@@ -52,17 +52,17 @@ See [Elemental Protection](Ability-Elemental-Protection) for how immunity abilit
 
 | Ability | Provided by |
 | --- | --- |
-| [Air Immunity](Ability-Air-Immunity) | [Air Forms](Air-Forms) |
-| [Dark Immunity](Ability-Dark-Immunity) | [Dark Forms](Dark-Forms), [Wither Ring](Wither-Ring) |
-| [Earth Immunity](Ability-Earth-Immunity) | [Earth Forms](Earth-Forms) |
-| [Fire Immunity](Ability-Fire-Immunity) | [Fire Forms](Fire-Forms), [Fire Dragon's Eye](Dragons-Eye) |
-| [Ice Immunity](Ability-Ice-Immunity) | [Ice Forms](Ice-Forms), [Ice Dragon's Eye](Dragons-Eye) |
-| [Light Immunity](Ability-Light-Immunity) | [Light Forms](Light-Forms) |
-| [Lightning Immunity](Ability-Lightning-Immunity) | [Lightning Forms](Lightning-Forms), [Lightning Dragon's Eye](Dragons-Eye) |
-| [Poison Immunity](Ability-Poison-Immunity) | [Poison Forms](Poison-Forms), [Poison Stone](Poison-Stone) |
-| [Void Immunity](Ability-Void-Immunity) | [Void Forms](Void-Forms) |
-| [Water Immunity](Ability-Water-Immunity) | [Water Forms](Water-Forms), [Stone of the Sea](Stone-of-the-Sea) |
-| [Wood Immunity](Ability-Wood-Immunity) | [Wood Forms](Wood-Forms) |
+| [Air Immunity](Ability-Air-Immunity) | Configurable; off by default |
+| [Dark Immunity](Ability-Dark-Immunity) | [Wither Ring](Wither-Ring) |
+| [Earth Immunity](Ability-Earth-Immunity) | Configurable; off by default |
+| [Fire Immunity](Ability-Fire-Immunity) | [Fire Dragon](Fire-Forms), [Fire Dragon's Eye](Dragons-Eye) |
+| [Ice Immunity](Ability-Ice-Immunity) | [Ice Dragon](Ice-Forms), [Ice Dragon's Eye](Dragons-Eye) |
+| [Light Immunity](Ability-Light-Immunity) | Configurable; off by default |
+| [Lightning Immunity](Ability-Lightning-Immunity) | [Lightning Dragon](Lightning-Forms), [Lightning Dragon's Eye](Dragons-Eye) |
+| [Poison Immunity](Ability-Poison-Immunity) | [Poison Stone](Poison-Stone) |
+| [Void Immunity](Ability-Void-Immunity) | Configurable; off by default |
+| [Water Immunity](Ability-Water-Immunity) | [Stone of the Sea](Stone-of-the-Sea) |
+| [Wood Immunity](Ability-Wood-Immunity) | Configurable; off by default |
 
 ## Affinities
 

@@ -2,25 +2,15 @@
 
 [Home](Home) / [Races](Races)
 
-Dwarves fit into lower spaces and mine faster with a suitable pickaxe. They hit harder but swing more slowly. A Dwarf can color the braided beard and its bands separately.
+Dwarves are a short, sturdy folk with a love of the earth and a taste for strong ale. The Dwarves of old tales carved halls into mountains and worked the metal they found there. In Trinkets and Baubles, a beautiful full beard is their most distinctive feature.
 
-**Race registry ID:** `xat:dwarf`
+As a Dwarf, you can work in low tunnels and get more out of an ore vein with a suitable pickaxe. A Fortune pickaxe builds on their natural mining bonus. Silk Touch is the better choice when you want the block itself.
 
-[Change form](#how-to-change-form) · [Abilities](#abilities) · [Default stats](#default-stats-neutral) · [Elemental forms](#elemental-forms)
+A Dwarf hits harder than a Human but walks and swings more slowly. With seven hearts, trading hits can be costly. You can customize the color of your braided beard and its bands separately.
 
-## How to change form
+[Default stats](#default-stats) · [Abilities](#abilities) · [Elemental forms](#elemental-forms) · [Resistances](#resistances) · [Change form](#how-to-change-form) · [Mod compatibility](#mod-compatibility)
 
-- While equipped: [Ring of the Dwarves](Transformation-Rings) · [Recipe](Transformation-Rings#ring-of-the-dwarves)
-- Temporary: [Dwarf potion](Potions#temporary-transformations)
-- Lasting: [Dwarf Stout](Transformation-Consumables) · [Recipe](Transformation-Consumables#dwarf-stout)
-
-## Abilities
-
-[Skilled Miner](Ability-Skilled-Miner)
-
-[Elemental forms](Elemental-Forms) can change your resistances.
-
-## Default stats (Neutral)
+## Default stats
 
 | Stat | Value |
 | --- | --- |
@@ -34,29 +24,55 @@ Dwarves fit into lower spaces and mine faster with a suitable pickaxe. They hit 
 | Knockback resistance | +20% |
 | Armor toughness | +25% |
 
-These values are for the base form before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+These values apply to all Dwarf forms before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+
+## Abilities
+
+[Skilled Miner](Ability-Skilled-Miner) adjusts mining speed to the hardness of the block. Use a suitable pickaxe for a chance at extra drops and experience. Silk Touch disables the extra Fortune drops, but the experience bonus is separate.
 
 ## Elemental forms
 
-Unlike the Neutral form, these variants do not have the base racial modifiers to armor toughness, attack damage, attack speed, knockback resistance, maximum health and movement speed.
+Every Dwarf keeps seven hearts, the same combat and movement stats, and Skilled Miner. Your element changes your resistances and weaknesses.
 
-The percentages below come from the form itself. The last column lists separate abilities that can add protection. See [Elemental Forms](Elemental-Forms) for how to choose a form and [Damage and Resistance](Elements) for how bonuses combine. The Ice form has both 10% Fire resistance and a 10% Fire weakness. They cancel each other out. The same applies to Earth for Lightning Dwarves.
+### Resistances
 
-| Form | Racial resistance | Weakness | Added abilities |
+These resistances come from the form itself. The matching [elemental ability](Ability-Elemental-Protection) is available in the configuration but off by default. Neutral has no racial damage modifiers.
+
+| Form | Matching resistance | Other resistances | Weakness |
 | --- | --- | --- | --- |
-| [Air](Air-Forms) | Air 30%, Earth 10%, Fire 10% | Void 10% | [Air Immunity](Ability-Air-Immunity) |
-| [Dark](Dark-Forms) | Dark 30%, Earth 10%, Fire 10% | Light 10% | [Dark Immunity](Ability-Dark-Immunity) |
-| [Earth](Earth-Forms) | Earth 40%, Fire 10% | Water 10% | [Earth Immunity](Ability-Earth-Immunity) |
-| [Fire](Fire-Forms) | Fire 40%, Earth 10% | Ice 10% | [Fire Immunity](Ability-Fire-Immunity) |
-| [Ice](Ice-Forms) | Ice 30%, Earth 10%, Fire 10% | Fire 10% | [Ice Immunity](Ability-Ice-Immunity) |
-| [Light](Light-Forms) | Light 30%, Earth 10%, Fire 10% | Dark 10% | [Light Immunity](Ability-Light-Immunity) |
-| [Lightning](Lightning-Forms) | Lightning 30%, Earth 10%, Fire 10% | Earth 10% | [Lightning Immunity](Ability-Lightning-Immunity) |
-| [Poison](Poison-Forms) | Poison 30%, Earth 10%, Fire 10% | Water 10% | [Poison Immunity](Ability-Poison-Immunity) |
-| [Void](Void-Forms) | Void 30%, Earth 10%, Fire 10% | None | [Void Immunity](Ability-Void-Immunity) |
-| [Water](Water-Forms) | Water 30%, Earth 10%, Fire 10% | Lightning 10% | [Water Immunity](Ability-Water-Immunity) |
-| [Wood](Wood-Forms) | Wood 30%, Water 30% | Fire 10% | [Wood Immunity](Ability-Wood-Immunity) |
+| [Air](Air-Forms) | 30% | Earth 10%, Fire 10% | Void 10% |
+| [Dark](Dark-Forms) | 30% | Earth 10%, Fire 10% | Light 10% |
+| [Earth](Earth-Forms) | 40% | Fire 10% | Water 10% |
+| [Fire](Fire-Forms) | 40% | Earth 10% | Ice 10% |
+| [Ice](Ice-Forms) | 30% | Earth 10%, Fire 10% | Fire 10% |
+| [Light](Light-Forms) | 30% | Earth 10%, Fire 10% | Dark 10% |
+| [Lightning](Lightning-Forms) | 30% | Earth 10%, Fire 10% | Earth 10% |
+| [Poison](Poison-Forms) | 30% | Earth 10%, Fire 10% | Water 10% |
+| [Void](Void-Forms) | 30% | Earth 10%, Fire 10% | None |
+| [Water](Water-Forms) | 30% | Earth 10%, Fire 10% | Lightning 10% |
+| [Wood](Wood-Forms) | 30% | Water 30% | Fire 10% |
 
-**Configuration:** `config/trinkets/races/dwarf.cfg` under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
+The Ice form’s 10% Fire resistance cancels its 10% Fire weakness. The same happens with Earth damage for a Lightning Dwarf.
+
+See [Damage and Resistance](Elements) for mixed damage and equipment bonuses.
+
+## How to change form
+
+- While equipped: [Ring of the Dwarves](Transformation-Rings) · [Recipe](Transformation-Rings#ring-of-the-dwarves)
+- Temporary: [Dwarf potion](Potions#temporary-transformations)
+- Lasting: [Dwarf Stout](Transformation-Consumables) · [Recipe](Transformation-Consumables#dwarf-stout)
+
+For an elemental form, use the [Race Selection Menu](Elemental-Forms) if your server allows it.
+
+## Configuration
+
+**Race registry ID:** `xat:dwarf`
+
+Open `config/trinkets/races/dwarf.cfg` and look under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
+
+## Mod compatibility
+
+- **[Distinct Damage Descriptions](Mod-Compatibility):** When its compatibility setting is active, typed defenses replace the resistance table above. Excess resistance no longer heals you.
 
 ---
 

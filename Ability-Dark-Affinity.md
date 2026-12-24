@@ -6,7 +6,7 @@
 
 Attacks have a 1 in 5 chance to inflict Wither for 2 seconds. Hit a Withered target to recover up to 2 health points (one heart) once per second. If the hit deals less than 2 damage, you only recover the damage dealt.
 
-This is separate from the healing you can receive when you take Dark damage with [Dark Immunity](Ability-Dark-Immunity).
+This is separate from the healing you can receive when you take Dark damage with [Dark Conversion](Ability-Dark-Immunity).
 
 ## Configuration
 

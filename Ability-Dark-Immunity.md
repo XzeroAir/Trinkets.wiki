@@ -2,13 +2,13 @@
 
 [Home](Home) / [Abilities](Abilities)
 
-**Provided by:** [Dark Forms](Dark-Forms), [Wither Ring](Wither-Ring)
+**Provided by:** [Wither Ring](Wither-Ring)
 
-Most Dark forms grant 200% Dark resistance and allow excess resistance to heal you. The Wither Ring converts 100% of incoming Dark damage into healing by default. Wither damage counts as Dark. You do not need extra resistance for the ring to work.
+Dark Dragons and Dark Slimes start with 100% Dark resistance from their damage rules, not this ability. Only the Slime can heal from extra resistance above 100%. A weakness can lower that total.
 
-Dark racial forms other than Slime use 200% Dark resistance with healing from excess resistance instead.
+On the [Wither Ring](Wither-Ring), this ability appears as **Dark Conversion**. It converts incoming Dark damage into healing before resistance or weakness is applied. Wither damage counts as Dark. An ordinary unarmed zombie attack counts as Melee and Blunt instead.
 
-A Dark Slime has a 100% protection ability and a separate racial rule that allows healing above 100%. Check your total in Elements. A weakness can also bring your resistance back below the healing threshold.
+See [Dark Forms](Dark-Forms) for the resistance of each race without equipment.
 
 ## Mod compatibility
 
@@ -19,7 +19,7 @@ A Dark Slime has a 100% protection ability and a separate racial rule that allow
 Open **Elements > Dark > Abilities > Dark Immunity** in the race file. For equipment, edit the item file instead.
 
 - **Protection Mode:** Choose resistance, immunity or a [healing mode](Ability-Elemental-Protection#configuration).
-- **Resistance Percentage:** Most Dark forms grant 200% resistance with excess healing. The Wither Ring uses 100% conversion instead.
+- **Resistance Percentage:** The ability defaults to 100% resistance. The Wither Ring uses 100% conversion instead.
 - **Overheal Basis:** For healing from excess resistance, choose whether armor reduces the healing.
 - **Damage Types:** Use **Elements > Dark > Damage Types** for the form’s separate [damage rules](Elements).
 

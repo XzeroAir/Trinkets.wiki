@@ -2,7 +2,7 @@
 
 [Home](Home) / [Abilities](Abilities)
 
-**Provided by:** [Water Forms](Water-Forms), [Stone of the Sea](Stone-of-the-Sea)
+**Provided by:** [Stone of the Sea](Stone-of-the-Sea)
 
 Grants 100% Water resistance. It does not supply air. The Stone of the Sea also gives [Water Affinity](Ability-Water-Affinity), which lets you breathe underwater.
 

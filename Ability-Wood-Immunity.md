@@ -2,7 +2,7 @@
 
 [Home](Home) / [Abilities](Abilities)
 
-**Provided by:** [Wood Forms](Wood-Forms)
+**Provided by:** Configurable; off by default
 
 Grants 100% Wood resistance by default. Your [racial resistance](Wood-Forms) and weaknesses also count toward the total shown in the Elements tab.
 

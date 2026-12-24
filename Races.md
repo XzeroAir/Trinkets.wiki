@@ -4,7 +4,7 @@
 
 [Compare elemental forms](Elemental-Forms) | [Attribute IDs](Attributes) | [Transformation effects](Potion-Effects)
 
-Choose a race to see how to become one, which abilities it grants and how its stats compare to a Human. Size is relative to a normal player. The Slime value is at full health.
+Choose a race to see how to become one, which abilities it grants and how its stats compare to a Human. Size is relative to a normal player’s height and width. The Slime value is at full health. All elements of a race share its default stats and general abilities.
 
 | Race | Registry ID | Size | Max MP | Affinity | Main traits |
 | --- | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ Choose a race to see how to become one, which abilities it grants and how its st
 | [Goblin](Race-Goblin) | `xat:goblin` | 50% | 75 | 1 | Wolf riding |
 | [Slime](Race-Slime) | `xat:slime` | 100% | 100 | 2 | Bouncing and companions |
 | [Taurus](Race-Taurus) | `xat:taurus` | 120% | 75 | 0.75 | Charging through enemies |
-| [Titan](Race-Titan) | `xat:titan` | 300% | 75 | 0.5 | Area mining and melee attacks |
+| [Titan](Race-Titan) | `xat:titan` | 200% | 75 | 0.5 | Area mining and melee attacks |
 
 ## Using race IDs in rules
 

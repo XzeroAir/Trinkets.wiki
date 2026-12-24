@@ -2,7 +2,7 @@
 
 [Home](Home) / [Abilities](Abilities)
 
-**Provided by:** [Fire Forms](Fire-Forms), [Fire Dragon's Eye](Dragons-Eye)
+**Provided by:** [Fire Dragon](Fire-Forms), [Fire Dragon's Eye](Dragons-Eye)
 
 Grants 100% Fire resistance against damage such as fire and lava. Check your total resistance if you also have a Fire weakness. A non-elemental Dragon's Eye does not grant this ability.
 

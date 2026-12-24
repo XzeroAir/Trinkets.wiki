@@ -2,7 +2,7 @@
 
 [Home](Home) / [Abilities](Abilities)
 
-**Provided by:** [Poison Forms](Poison-Forms), [Poison Stone](Poison-Stone)
+**Provided by:** [Poison Stone](Poison-Stone)
 
 Grants 100% Poison resistance. The Poison Stone also blocks the Poison and Hunger effects. Resistance to a damage type alone does not prevent a potion effect.
 

@@ -4,7 +4,7 @@
 
 ## Fitting through a gap
 
-Your height determines whether you fit under a ceiling. Width determines whether you fit between walls. The Stats tab shows your actual dimensions, which can be smaller than your intended [race size](Races).
+Your height determines whether you fit under a ceiling. Width determines whether you fit between walls. A [Titan](Race-Titan) at 200% size is twice a Human’s height and twice a Human’s width. The Stats tab shows your actual dimensions, which can be smaller than your intended [race size](Races).
 
 If you start growing under a ceiling, growth pauses when you run out of room. Move into a wider or taller space to finish growing. Staying cramped can cause crushing damage that bypasses armor. The more of your size is blocked, the more damage you take.
 

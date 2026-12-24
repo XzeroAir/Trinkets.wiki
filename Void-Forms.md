@@ -2,13 +2,13 @@
 
 [Home](Home) / [Races](Races) / [Elemental Forms](Elemental-Forms)
 
-All Void forms grant [Void Immunity](Ability-Void-Immunity) by default. The table shows racial resistances and weaknesses before the ability and equipment apply.
+Void Dragons and Void Slimes get 100% resistance from their damage rules. No race starts with [Void Immunity](Ability-Void-Immunity) enabled. A Slime needs more than 100% Void resistance to heal from Void damage.
 
 **Element registry ID:** `xat:void`
 
 ## Race variants
 
-| Form | Racial resistance | Weakness |
+| Form | Default resistance | Weakness |
 | --- | --- | --- |
 | [Void Dragon](Race-Dragon#elemental-forms) | Void 100% | None |
 | [Void Dwarf](Race-Dwarf#elemental-forms) | Void 30%, Earth 10%, Fire 10% | None |
@@ -17,7 +17,7 @@ All Void forms grant [Void Immunity](Ability-Void-Immunity) by default. The tabl
 | [Void Fairy](Race-Fairy#elemental-forms) | Void 50% | None |
 | [Void Goblin](Race-Goblin#elemental-forms) | Void 20% | None |
 | [Void Human](Race-Human#elemental-forms) | Void 20% | None |
-| [Void Slime](Race-Slime#elemental-forms) | Void 100% (healing) | None |
+| [Void Slime](Race-Slime#elemental-forms) | Void 100% | None |
 | [Void Taurus](Race-Taurus#elemental-forms) | Void 10% | None |
 | [Void Titan](Race-Titan#elemental-forms) | Void 80% | None |
 

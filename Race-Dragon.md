@@ -2,35 +2,15 @@
 
 [Home](Home) / [Races](Races)
 
-Dragons can fly and search for ores. The element determines which breath attack you use. A Fire Dragon and a Lightning Dragon have the same base mana pool but different attacks.
+Dragons appear in countless stories, from the great serpents of river legends to the winged beasts that guard mountains of gold. In Trinkets and Baubles, a Dragon stands a little taller than a Human, with horns and a pair of broad wings. Even the old fondness for treasure survives in Greedy Eyes.
 
-**Race registry ID:** `xat:dragon`
+You can take off from a standstill, glide between peaks and fight from the air. Flight and breath attacks draw on the same mana pool. If you spend it all getting to a fight, you may have to land before you can attack. Underground, Night Vision helps you see the cave and Greedy Eyes points you toward ore still hidden behind the walls.
 
-[Change form](#how-to-become-a-dragon) · [Abilities](#abilities) · [Default stats](#default-stats-neutral) · [Elemental forms](#elemental-forms) · [Mod compatibility](#mod-compatibility)
+Your element changes how you fight. An Ice Dragon can slow a group and cross water on foot. A Lightning Dragon can weaken nearby enemies with a stream of shots or charge a single bolt. A Light Dragon lines up several targets for one piercing shot. Only Neutral, Fire, Ice, Lightning and Light Dragons have a breath attack.
 
-## How to become a Dragon
+[Default stats](#default-stats) · [Abilities](#abilities) · [Elemental forms](#elemental-forms) · [Resistances](#resistances) · [Change form](#how-to-become-a-dragon) · [Mod compatibility](#mod-compatibility)
 
-- While equipped: [Ring of the Dragons](Transformation-Rings) · [Recipe](Transformation-Rings#ring-of-the-dragons)
-- Temporary: [Dragon potion](Potions#temporary-transformations)
-- Lasting: [Dragon Gem](Transformation-Consumables) · [Recipe](Transformation-Consumables#dragon-gem)
-
-The ring, potion and gem also come in Fire, Ice and Lightning versions. For Light, use the Race Selection Menu if available.
-
-## Abilities
-
-All Dragons: [Flying](Ability-Flight), [Elytra Flight](Ability-Elytra-Style-Gliding), [Night Vision](Ability-Night-Vision), [Greedy Eyes](Ability-Greedy-Eyes)
-
-| Form | Elemental abilities |
-| --- | --- |
-| Neutral | [Dragon Breath](Ability-Dragon-Breath) |
-| Fire | [Fire Breath](Ability-Fire-Breath), [Fire Immunity](Ability-Fire-Immunity) |
-| Ice | [Ice Breath](Ability-Ice-Breath), [Ice Immunity](Ability-Ice-Immunity), [Frost Walker](Ability-Frost-Walker) |
-| Lightning | [Lightning Breath](Ability-Lightning-Breath), [Lightning Immunity](Ability-Lightning-Immunity), [Lightning Affinity](Ability-Lightning-Bolt) |
-| Light | [Light Breath](Ability-Light-Breath), [Light Immunity](Ability-Light-Immunity) |
-
-See [all Dragon forms](#elemental-forms) for the immunities and weaknesses of each element.
-
-## Default stats (Neutral)
+## Default stats
 
 | Stat | Value |
 | --- | --- |
@@ -42,27 +22,64 @@ See [all Dragon forms](#elemental-forms) for the immunities and weaknesses of ea
 | Flight speed | -40% |
 | Armor toughness | +50% |
 
-These values are for the base form before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+These values apply to all Dragon forms before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+
+## Abilities
+
+- [Flying](Ability-Flight) and [Elytra Flight](Ability-Elytra-Style-Gliding) require visible wings. Double-tap Jump to fly or press Jump while falling to glide. At the default affinity, flying costs 5 MP per second.
+- [Night Vision](Ability-Night-Vision) lets you see in darkness. Toggle it with **Dragons Eye: Night Vision**.
+- [Greedy Eyes](Ability-Greedy-Eyes) marks the nearest matching block with particles. Use **Dragons Eye: Cycle** to choose what to look for.
+
+Hold **Race: Active** to use your breath attack. Light Breath charges a shot instead of firing continuously.
+
+| Form | Attacks and other abilities |
+| --- | --- |
+| Neutral | [Dragon Breath](Ability-Dragon-Breath). Fire Immunity is off by default for this form. |
+| Fire | [Fire Breath](Ability-Fire-Breath) deals Fire damage. |
+| Ice | [Ice Breath](Ability-Ice-Breath) slows enemies. [Frost Walker](Ability-Frost-Walker) freezes a path across water. |
+| Lightning | [Lightning Breath](Ability-Lightning-Breath) inflicts Slowness and Weakness. Hold **Arcing Orb: Lightning Bolt** to charge [Lightning Affinity](Ability-Lightning-Bolt). |
+| Light | [Light Breath](Ability-Light-Breath) passes through targets and loses energy as it travels. |
+| Air, Dark, Earth, Poison, Void, Water, Wood | No breath attack. You keep flight, gliding, Night Vision and Greedy Eyes. |
 
 ## Elemental forms
 
-The percentages below come from the form itself. The last column lists separate abilities that can add protection. See [Elemental Forms](Elemental-Forms) for how to choose a form and [Damage and Resistance](Elements) for how bonuses combine. Fire, Ice and Lightning give -60% flight speed instead of -40%. Wood has no flight speed penalty, but also loses the usual Dragon bonuses to maximum health, attack damage and armor toughness. Forms without a breath attack keep flight, Night Vision and Greedy Eyes.
+Every Dragon keeps the same health, attack damage, armor toughness and flight speed. Your element determines which breath attacks, extra abilities and protections you get.
 
-| Form | Racial resistance | Weakness | Added abilities |
-| --- | --- | --- | --- |
-| [Air](Air-Forms) | Air 100% | Void 50% | [Air Immunity](Ability-Air-Immunity) |
-| [Dark](Dark-Forms) | Dark 100% | Light 50% | [Dark Immunity](Ability-Dark-Immunity) |
-| [Earth](Earth-Forms) | Earth 100% | Water 50% | [Earth Immunity](Ability-Earth-Immunity) |
-| [Fire](Fire-Forms) | Fire 100% | Ice 50% | [Fire Immunity](Ability-Fire-Immunity), [Fire Breath](Ability-Fire-Breath) |
-| [Ice](Ice-Forms) | Ice 100% | Fire 50% | [Ice Immunity](Ability-Ice-Immunity), [Ice Breath](Ability-Ice-Breath), [Frost Walker](Ability-Frost-Walker) |
-| [Light](Light-Forms) | Light 100% | Dark 50% | [Light Immunity](Ability-Light-Immunity), [Light Breath](Ability-Light-Breath) |
-| [Lightning](Lightning-Forms) | Lightning 100% | Earth 50% | [Lightning Immunity](Ability-Lightning-Immunity), [Lightning Breath](Ability-Lightning-Breath), [Lightning Affinity](Ability-Lightning-Bolt) |
-| [Poison](Poison-Forms) | Poison 100% | Water 50% | [Poison Immunity](Ability-Poison-Immunity) |
-| [Void](Void-Forms) | Void 100% | None | [Void Immunity](Ability-Void-Immunity) |
-| [Water](Water-Forms) | Water 100% | Lightning 50% | [Water Immunity](Ability-Water-Immunity) |
-| [Wood](Wood-Forms) | Wood 100%, Water 15% | Fire 50% | [Wood Immunity](Ability-Wood-Immunity) |
+### Resistances
 
-**Configuration:** `config/trinkets/races/dragon.cfg` under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
+Fire, Ice and Lightning Dragons gain 100% resistance from their matching ability. Other elemental Dragons have the same protection through damage rules, without a potion effect. A weakness can reduce that protection. Extra resistance does not normally heal a Dragon. The exception is a [Wood Dragon](Wood-Forms): only Water resistance above 100% can heal it from Water damage. Neutral Dragons have no built-in elemental resistance.
+
+| Form | Matching resistance | Other resistances | Weakness | Ability |
+| --- | --- | --- | --- | --- |
+| [Air](Air-Forms) | 100% | None | Void 50% | None |
+| [Dark](Dark-Forms) | 100% | None | Light 50% | None |
+| [Earth](Earth-Forms) | 100% | None | Water 50% | None |
+| [Fire](Fire-Forms) | 100% | None | Ice 50% | [Fire Immunity](Ability-Fire-Immunity) |
+| [Ice](Ice-Forms) | 100% | None | Fire 50% | [Ice Immunity](Ability-Ice-Immunity) |
+| [Light](Light-Forms) | 100% | None | Dark 50% | None |
+| [Lightning](Lightning-Forms) | 100% | None | Earth 50% | [Lightning Immunity](Ability-Lightning-Immunity) |
+| [Poison](Poison-Forms) | 100% | None | Water 50% | None |
+| [Void](Void-Forms) | 100% | None | None | None |
+| [Water](Water-Forms) | 100% | None | Lightning 50% | None |
+| [Wood](Wood-Forms) | 100% | Water 15% | Fire 50% | None |
+
+See [Damage and Resistance](Elements) for mixed damage and equipment bonuses.
+
+## How to become a Dragon
+
+- While equipped: [Ring of the Dragons](Transformation-Rings) · [Recipe](Transformation-Rings#ring-of-the-dragons)
+- Temporary: [Dragon potion](Potions#temporary-transformations)
+- Lasting: [Dragon Gem](Transformation-Consumables) · [Recipe](Transformation-Consumables#dragon-gem)
+
+The ring, potion and gem also come in Fire, Ice and Lightning versions.
+
+For other elements, use the [Race Selection Menu](Elemental-Forms) if your server allows it. The menu is off by default, and the server must also allow Dragon in the race list.
+
+## Configuration
+
+**Race registry ID:** `xat:dragon`
+
+Open `config/trinkets/races/dragon.cfg` and look under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
 
 ## Mod compatibility
 
@@ -70,6 +87,8 @@ The percentages below come from the form itself. The last column lists separate 
 - **[Lycanites Mobs](https://www.curseforge.com/minecraft/mc-mods/lycanites-mobs):** The Fire form removes Smouldering. The Lightning form removes Paralysis.
 - **[Ice and Fire: RLCraft Edition](https://www.curseforge.com/minecraft/mc-mods/iceandfire-rlcraft):** The Lightning form removes Paralysis.
 - **[Enhanced Visuals](https://www.curseforge.com/minecraft/mc-mods/enhancedvisuals):** [Gritless Vision](Ability-Gritless-Vision) hides on-screen fire and smoke. It is off by default.
+
+- **[Distinct Damage Descriptions](Mod-Compatibility):** When its compatibility setting is active, typed defenses replace the resistance table above. Excess resistance no longer heals you.
 
 ---
 

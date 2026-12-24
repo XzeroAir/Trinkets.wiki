@@ -2,30 +2,19 @@
 
 [Home](Home) / [Races](Races)
 
-Titans are three times the usual height and width. Find open ground before transforming.
+The Titans of Greek myth belonged to an older generation of gods who ruled before the Olympians. In Trinkets and Baubles, the name belongs to a race of towering giants. A Titan is twice as tall and twice as wide as a Human. You still need more room than an ordinary doorway provides.
 
-**Race registry ID:** `xat:titan`
+Transform outdoors, where there’s room to stand and swing. A Titan can reach twice as far, step up 1.6 blocks without jumping and strike several enemies at once, but takes longer to swing again.
 
-[Change form](#how-to-change-form) · [Abilities](#abilities) · [Default stats](#default-stats-neutral) · [Elemental forms](#elemental-forms) · [Mod compatibility](#mod-compatibility)
+Your size matters outside combat too. You can clear several blocks with one mining swing, trample crops by walking over them and sink in deep water. Sneaking gives you finer control when you’re building or crossing a farm.
 
-## How to change form
+[Default stats](#default-stats) · [Abilities](#abilities) · [Elemental forms](#elemental-forms) · [Resistances](#resistances) · [Change form](#how-to-change-form) · [Mod compatibility](#mod-compatibility)
 
-- While equipped: [Ring of the Titans](Transformation-Rings) · [Recipe](Transformation-Rings#ring-of-the-titans)
-- Temporary: [Titan potion](Potions#temporary-transformations)
-- Lasting: [Titan's Spirit](Transformation-Consumables) · [Recipe](Transformation-Consumables#titans-spirit)
-
-## Abilities
-
-- [Heavy](Ability-Heavy) makes you sink in deep water and weighs down boats. The [Stone of the Sea](Stone-of-the-Sea) counters both effects through [Skilled Swimmer](Ability-Skilled-Swimmer). It doesn’t prevent trampling.
-- [Large Hands](Ability-Large-Hands) lets you mine several blocks at once and hit nearby targets with a melee attack. Hold **Sneak** to mine a single block or cross farmland without trampling it.
-
-[Elemental forms](Elemental-Forms) can change your resistances.
-
-## Default stats (Neutral)
+## Default stats
 
 | Stat | Value |
 | --- | --- |
-| Height and width | 300% |
+| Height and width | 200% |
 | Maximum MP | 75 |
 | Magic Affinity | 0.5 |
 | Maximum health | +200% (30 hearts) |
@@ -33,36 +22,63 @@ Titans are three times the usual height and width. Find open ground before trans
 | Attack damage | +50% |
 | Knockback resistance | +1 |
 | Jump strength | +75% |
-| Step height | +1.4 |
+| Step height | +1.0 (1.6 blocks total) |
 | Reach | +100% |
 
-These values are for the base form before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+These values apply to all Titan forms before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+
+In 0.33.4, Titans were three times as tall and three times as wide as Humans. The 0.34 defaults reduce both dimensions from 300% to 200%, keeping the same proportions. Step height drops from 2 blocks to 1.6 blocks. An existing race config can still use the old size and step height.
+
+## Abilities
+
+- [Heavy](Ability-Heavy) makes you sink in deep water and weighs down boats. The [Stone of the Sea](Stone-of-the-Sea) counters both effects through [Skilled Swimmer](Ability-Skilled-Swimmer). It doesn’t prevent trampling.
+- [Large Hands](Ability-Large-Hands) lets you mine several blocks at once and hit nearby targets with a melee attack. Hold **Sneak** to mine a single block or cross farmland without trampling it.
 
 ## Elemental forms
 
-Unlike the Neutral form, these variants do not have the base racial modifiers to attack damage, attack speed, jump, knockback resistance, maximum health, reach and step height.
+Every Titan keeps 30 hearts, double reach, the same jump and step height, and the same slower, stronger attacks. Heavy and Large Hands work in every form.
 
-The percentages below come from the form itself. The last column lists separate abilities that can add protection. See [Elemental Forms](Elemental-Forms) for how to choose a form and [Damage and Resistance](Elements) for how bonuses combine.
+### Resistances
 
-| Form | Racial resistance | Weakness | Added abilities |
+These resistances come from the form itself. The matching [elemental ability](Ability-Elemental-Protection) is available in the configuration but off by default. Neutral has no racial damage modifiers.
+
+| Form | Matching resistance | Other resistances | Weakness |
 | --- | --- | --- | --- |
-| [Air](Air-Forms) | Air 80% | Void 40% | [Air Immunity](Ability-Air-Immunity) |
-| [Dark](Dark-Forms) | Dark 80% | Light 40% | [Dark Immunity](Ability-Dark-Immunity) |
-| [Earth](Earth-Forms) | Earth 80% | Water 40% | [Earth Immunity](Ability-Earth-Immunity) |
-| [Fire](Fire-Forms) | Fire 80% | Ice 40% | [Fire Immunity](Ability-Fire-Immunity) |
-| [Ice](Ice-Forms) | Ice 80% | Fire 40% | [Ice Immunity](Ability-Ice-Immunity) |
-| [Light](Light-Forms) | Light 80% | Dark 40% | [Light Immunity](Ability-Light-Immunity) |
-| [Lightning](Lightning-Forms) | Lightning 80% | Earth 40% | [Lightning Immunity](Ability-Lightning-Immunity) |
-| [Poison](Poison-Forms) | Poison 80% | Water 40% | [Poison Immunity](Ability-Poison-Immunity) |
-| [Void](Void-Forms) | Void 80% | None | [Void Immunity](Ability-Void-Immunity) |
-| [Water](Water-Forms) | Water 80% | Lightning 40% | [Water Immunity](Ability-Water-Immunity) |
-| [Wood](Wood-Forms) | Wood 80%, Water 80% | Fire 40% | [Wood Immunity](Ability-Wood-Immunity) |
+| [Air](Air-Forms) | 80% | None | Void 40% |
+| [Dark](Dark-Forms) | 80% | None | Light 40% |
+| [Earth](Earth-Forms) | 80% | None | Water 40% |
+| [Fire](Fire-Forms) | 80% | None | Ice 40% |
+| [Ice](Ice-Forms) | 80% | None | Fire 40% |
+| [Light](Light-Forms) | 80% | None | Dark 40% |
+| [Lightning](Lightning-Forms) | 80% | None | Earth 40% |
+| [Poison](Poison-Forms) | 80% | None | Water 40% |
+| [Void](Void-Forms) | 80% | None | None |
+| [Water](Water-Forms) | 80% | None | Lightning 40% |
+| [Wood](Wood-Forms) | 80% | Water 80% | Fire 40% |
 
-**Configuration:** `config/trinkets/races/titan.cfg` under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
+See [Damage and Resistance](Elements) for mixed damage and equipment bonuses.
+
+## How to change form
+
+- While equipped: [Ring of the Titans](Transformation-Rings) · [Recipe](Transformation-Rings#ring-of-the-titans)
+- Temporary: [Titan potion](Potions#temporary-transformations)
+- Lasting: [Titan's Spirit](Transformation-Consumables) · [Recipe](Transformation-Consumables#titans-spirit)
+
+For an elemental form, use the [Race Selection Menu](Elemental-Forms) if your server allows it.
+
+## Configuration
+
+**Race registry ID:** `xat:titan`
+
+Open `config/trinkets/races/titan.cfg` and look under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
+
+To use the new defaults with an existing config, back up the file first. Reset both height and width, then reset the **Attributes** lists for Neutral and all 11 elemental forms to adopt the new step height.
 
 ## Mod compatibility
 
-- **[Spartan Weaponry](https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry):** Neutral Titans gain +5% attack damage while holding a wooden, stone, iron, gold or diamond greatsword in their main hand. Elemental Titans do not get this bonus.
+- **[Spartan Weaponry](https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry):** All Titans gain +5% attack damage while holding a wooden, stone, iron, gold or diamond greatsword in their main hand.
+
+- **[Distinct Damage Descriptions](Mod-Compatibility):** When its compatibility setting is active, typed defenses replace the resistance table above. Excess resistance no longer heals you.
 
 ---
 

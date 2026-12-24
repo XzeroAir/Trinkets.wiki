@@ -2,7 +2,7 @@
 
 [Home](Home) / [Abilities](Abilities)
 
-**Provided by:** [Light Forms](Light-Forms)
+**Provided by:** Configurable; off by default
 
 Grants 100% Light resistance by default. Guardian beams deal Light damage. Your [racial resistance](Light-Forms) and weaknesses also count toward the total shown in the Elements tab.
 

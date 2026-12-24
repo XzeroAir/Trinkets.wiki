@@ -2,25 +2,15 @@
 
 [Home](Home) / [Races](Races)
 
-A Taurus can step up a full block without jumping, even while charging. Hold **Race: Active** to charge Stampede and release to rush through targets.
+The Taurus are bull-like folk with a prominent pair of horns. They stand a little taller than Humans and share the sturdy build and headlong charge of the animal behind their name.
 
-**Race registry ID:** `xat:taurus`
+With Stampede, you can rush through a line of enemies, damaging and knocking back each one along the way. You can step up a full block without jumping, so a low ledge won’t interrupt your charge.
 
-[Change form](#how-to-change-form) · [Abilities](#abilities) · [Default stats](#default-stats-neutral) · [Elemental forms](#elemental-forms)
+A Taurus has fifteen hearts, stronger armor and greater knockback resistance. You move more slowly between charges and swim more slowly too. Leave room for a run on solid ground when you can.
 
-## How to change form
+[Default stats](#default-stats) · [Abilities](#abilities) · [Elemental forms](#elemental-forms) · [Resistances](#resistances) · [Change form](#how-to-change-form) · [Mod compatibility](#mod-compatibility)
 
-- While equipped: [Ring of the Taurus](Transformation-Rings) · [Recipe](Transformation-Rings#ring-of-the-taurus)
-- Temporary: [Taurus potion](Potions#temporary-transformations)
-- Lasting: [Taurus Grass Tea](Transformation-Consumables) · [Recipe](Transformation-Consumables#taurus-grass-tea)
-
-## Abilities
-
-[Stampede](Ability-Stampede)
-
-[Elemental forms](Elemental-Forms) can change your resistances.
-
-## Default stats (Neutral)
+## Default stats
 
 | Stat | Value |
 | --- | --- |
@@ -36,29 +26,53 @@ A Taurus can step up a full block without jumping, even while charging. Hold **R
 | Step height | +0.6 |
 | Swim speed | -15% |
 
-These values are for the base form before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+These values apply to all Taurus forms before equipment, [gender modifiers](Elixirs) and other effects. See [Mana and Magic Affinity](Mana) for casting costs.
+
+## Abilities
+
+Hold **Race: Active** to charge [Stampede](Ability-Stampede), then release to rush forward. A full charge costs 20 MP at the default affinity. You travel more slowly if you launch in midair.
 
 ## Elemental forms
 
-Unlike the Neutral form, these variants do not have the base racial modifiers to armor, armor toughness, attack damage, knockback resistance, maximum health, movement speed and swim speed.
+Every Taurus keeps fifteen hearts, the same armor and movement stats, and Stampede. You can still step up a full block without jumping.
 
-The percentages below come from the form itself. The last column lists separate abilities that can add protection. See [Elemental Forms](Elemental-Forms) for how to choose a form and [Damage and Resistance](Elements) for how bonuses combine.
+### Resistances
 
-| Form | Racial resistance | Weakness | Added abilities |
+These resistances come from the form itself. The matching [elemental ability](Ability-Elemental-Protection) is available in the configuration but off by default. Neutral has no racial damage modifiers.
+
+| Form | Matching resistance | Other resistances | Weakness |
 | --- | --- | --- | --- |
-| [Air](Air-Forms) | Air 10% | None | [Air Immunity](Ability-Air-Immunity) |
-| [Dark](Dark-Forms) | Dark 10% | None | [Dark Immunity](Ability-Dark-Immunity) |
-| [Earth](Earth-Forms) | Earth 10% | None | [Earth Immunity](Ability-Earth-Immunity) |
-| [Fire](Fire-Forms) | Fire 10% | None | [Fire Immunity](Ability-Fire-Immunity) |
-| [Ice](Ice-Forms) | Ice 10% | None | [Ice Immunity](Ability-Ice-Immunity) |
-| [Light](Light-Forms) | Light 10% | None | [Light Immunity](Ability-Light-Immunity) |
-| [Lightning](Lightning-Forms) | Lightning 10% | None | [Lightning Immunity](Ability-Lightning-Immunity) |
-| [Poison](Poison-Forms) | Poison 10% | None | [Poison Immunity](Ability-Poison-Immunity) |
-| [Void](Void-Forms) | Void 10% | None | [Void Immunity](Ability-Void-Immunity) |
-| [Water](Water-Forms) | Water 10% | None | [Water Immunity](Ability-Water-Immunity) |
-| [Wood](Wood-Forms) | Wood 10%, Water 10% | Fire 10% | [Wood Immunity](Ability-Wood-Immunity) |
+| [Air](Air-Forms) | 10% | None | None |
+| [Dark](Dark-Forms) | 10% | None | None |
+| [Earth](Earth-Forms) | 10% | None | None |
+| [Fire](Fire-Forms) | 10% | None | None |
+| [Ice](Ice-Forms) | 10% | None | None |
+| [Light](Light-Forms) | 10% | None | None |
+| [Lightning](Lightning-Forms) | 10% | None | None |
+| [Poison](Poison-Forms) | 10% | None | None |
+| [Void](Void-Forms) | 10% | None | None |
+| [Water](Water-Forms) | 10% | None | None |
+| [Wood](Wood-Forms) | 10% | Water 10% | Fire 10% |
 
-**Configuration:** `config/trinkets/races/taurus.cfg` under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
+See [Damage and Resistance](Elements) for mixed damage and equipment bonuses.
+
+## How to change form
+
+- While equipped: [Ring of the Taurus](Transformation-Rings) · [Recipe](Transformation-Rings#ring-of-the-taurus)
+- Temporary: [Taurus potion](Potions#temporary-transformations)
+- Lasting: [Taurus Grass Tea](Transformation-Consumables) · [Recipe](Transformation-Consumables#taurus-grass-tea)
+
+For an elemental form, use the [Race Selection Menu](Elemental-Forms) if your server allows it. The menu is off by default, and the server must also allow Taurus in the race list.
+
+## Configuration
+
+**Race registry ID:** `xat:taurus`
+
+Open `config/trinkets/races/taurus.cfg` and look under **Elements**. Each form has its own [attributes](Attributes), [effects](Potion-Effects) and damage rules.
+
+## Mod compatibility
+
+- **[Distinct Damage Descriptions](Mod-Compatibility):** When its compatibility setting is active, typed defenses replace the resistance table above. Excess resistance no longer heals you.
 
 ---
 

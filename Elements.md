@@ -14,7 +14,7 @@ Your race, abilities and equipment contribute to the same resistance total. A 10
 
 - **Resistance** reduces matching damage. At 100% it blocks that damage unless a weakness lowers the total.
 - **Immunity** blocks matching damage independently of the resistance total.
-- **Healing from resistance** converts excess protection into health only when that ability allows it. A [Wood Slime](Race-Slime) can heal from Wood damage because [Wood Immunity](Ability-Wood-Immunity) raises its racial resistance above 100%.
+- **Healing from resistance** requires a rule or ability that allows it. A [Wood Slime](Race-Slime) has a damage rule that gives it 100% Wood resistance and allows healing. Only extra resistance above that threshold heals it. All [Wood forms](Wood-Forms) can also heal from Water damage, but only from the part of their total Water resistance above 100%. Healing uses damage after armor by default.
 - **Conversion** turns matching damage into healing directly. The [Wither Ring](Wither-Ring) uses this for Dark damage.
 
 An ability can have "Immunity" in its name but grant resistance. Read the protection tooltip for the amount and whether healing is enabled. Blocking damage does not automatically prevent a potion effect.

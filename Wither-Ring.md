@@ -4,7 +4,7 @@
 
 Converts Dark damage into healing and removes Nausea. Your attacks have a chance to inflict Wither, and hitting an enemy already affected by Wither restores health.
 
-**Abilities:** [Dark Affinity](Ability-Dark-Affinity), [Dark Immunity](Ability-Dark-Immunity)
+**Abilities:** [Dark Affinity](Ability-Dark-Affinity), [Dark Conversion](Ability-Dark-Immunity)
 
 **Item ID:** `xat:wither_ring`
 

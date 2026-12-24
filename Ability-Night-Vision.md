@@ -2,7 +2,7 @@
 
 [Home](Home) / [Abilities](Abilities)
 
-**Provided by:** [Dragon](Race-Dragon), [Faelis](Race-Faelis), [Ring of Enchanted Eyes](Ring-of-Enchanted-Eyes), [Dragon's Eye](Dragons-Eye)
+**Provided by:** [Dragon](Race-Dragon), [Faelis](Race-Faelis) (off by default), [Ring of Enchanted Eyes](Ring-of-Enchanted-Eyes), [Dragon's Eye](Dragons-Eye)
 
 Press **Dragons Eye: Night Vision** to switch Night Vision on or off. The same key works even if your race or ring provides it. Blindness prevents Night Vision from taking effect.
 
