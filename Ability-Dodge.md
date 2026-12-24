@@ -1,0 +1,23 @@
+# Dodging
+
+[Home](Home) / [Abilities](Abilities)
+
+**Provided by:** [Arcing Orb](Arcing-Orb)
+
+Double-tap a movement key to dash in that direction. Dodging can stun targets within 2 blocks. The base cost is 30 MP and the cooldown is 1 second.
+
+If your pack uses a dedicated key instead, check **Arcing Orb: Dodge** in Controls.
+
+## Mod compatibility
+
+- **[Elenai Dodge 1](https://www.curseforge.com/minecraft/mc-mods/elenai-dodge):** With compatibility enabled, Elenai controls the dodge and its cooldown. The [Arcing Orb](Arcing-Orb) only needs MP for the added effects, not the movement.
+
+## Configuration
+
+Adjust MP cost, cooldown, stun and stun radius. The client option controls whether movement keys trigger a dodge.
+
+**File** under [`config/trinkets/`](Configuration): `items/arcing_orb.cfg`.
+
+---
+
+[All abilities](Abilities) · [General abilities](Abilities#general-abilities) · [Controls](Controls)
